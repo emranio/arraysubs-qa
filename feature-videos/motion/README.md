@@ -14,6 +14,10 @@ objects (brand rules in `AGENTS.md`, "Image Generation Style").
 - `home-pitch/`: the homepage hero pitch. `pitch.js` holds one paused GSAP timeline; `?layout=phone`
   renders the 1080x1080 phone cut from the same timeline. `STORYBOARD.md` is the design source.
   GSAP plugins and the Funnel fonts are vendored in `home-pitch/vendor/`.
+- `bf-pitch/`: Black Friday cut (2026): a sale intro (master timeline, 0–2.6 s) in front of the
+  home pitch, then an "up to 75% off" act, a plan-tickets act and a sale end card (holds, no loop).
+  It shares `home-pitch/vendor/`. Sale facts come from `web-content/src/data/pricing.ts`; update
+  the copy there first if the offer changes. Not published to the site: render it to a file.
 
 ## Commands
 

@@ -1,4 +1,4 @@
 {
-  "_note": "Temporary: wp.org readme screenshots (2026-11-28). Currency symbol on the left. Delete after capture.",
+  "_note": "wp.org readme screenshots (wporg-screenshots/shoot.mjs sends fv_clip=wporg-shots): currency symbol on the left, request-scoped only.",
   "options": { "woocommerce_currency_pos": "left" }
 }

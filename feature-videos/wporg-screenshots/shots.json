@@ -1,0 +1,88 @@
+[
+ {
+  "name": "01-overview",
+  "url": "/wp-admin/admin.php?page=arraysubs-mainadmin#/overview",
+  "fold": true,
+  "wait": 5000,
+  "hide": [
+   ".arraysubs-onboarding"
+  ]
+ },
+ {
+  "name": "02-product",
+  "url": "/product/herbal-tea-club/",
+  "as": 0,
+  "wait": 2000,
+  "js": "[...document.querySelectorAll('body *')].filter(e=>e.childElementCount<=2&&e.textContent.trim().startsWith('Shipping charged on every renewal')).slice(-1).forEach(e=>{let n=e;while(n.parentElement&&n.parentElement.childElementCount===1)n=n.parentElement;n.style.display='none'})"
+ },
+ {
+  "name": "03-box",
+  "url": "/product/demo-%c2%b7-build-your-monthly-coffee-box/",
+  "as": 1056,
+  "wait": 2500,
+  "click": [
+   ".arraysubs-box-open",
+   ".arraysubs-box-step.is-active .arraysubs-box-card:has(.arraysubs-box-card__name:text-is('Single-origin Coffee')) .arraysubs-box-qty-plus",
+   ".arraysubs-box-step.is-active .arraysubs-box-card:has(.arraysubs-box-card__name:text-is('Herbal Tea Collection')) .arraysubs-box-qty-plus",
+   ".arraysubs-box-step.is-active .arraysubs-box-card:has(.arraysubs-box-card__name:text-is('Single-origin Coffee')) .arraysubs-box-qty-plus"
+  ]
+ },
+ {
+  "name": "04-billing",
+  "url": "/wp-admin/post.php?post=32818&action=edit",
+  "fold": true,
+  "wait": 2500,
+  "click": [
+   ".arraysubs_options a"
+  ],
+  "js": "[...document.querySelectorAll('#woocommerce-product-data *')].filter(e=>e.childElementCount===0&&e.textContent.includes('Active Subscriptions')).forEach(e=>{const n=e.closest('div');if(n)n.style.display='none'})",
+  "scrollTo": "#woocommerce-product-data",
+  "scrollOffset": 50
+ },
+ {
+  "name": "05-subs",
+  "url": "/wp-admin/admin.php?page=arraysubs-mainadmin#/subscriptions",
+  "fold": true,
+  "wait": 4000
+ },
+ {
+  "name": "06-detail",
+  "url": "/wp-admin/admin.php?page=arraysubs-mainadmin#/subscriptions/detail/26059",
+  "fold": true,
+  "wait": 4000
+ },
+ {
+  "name": "07-myacct",
+  "url": "/my-account/as-view-subscription/26059/",
+  "as": 61,
+  "wait": 2500,
+  "h": 1000,
+  "js": "document.querySelectorAll('.woocommerce-MyAccount-content p').forEach(p=>{if(p.textContent.includes('Need to modify'))p.style.display='none'})",
+  "scrollTo": "h1",
+  "scrollOffset": 24
+ },
+ {
+  "name": "08-access",
+  "url": "/wp-admin/admin.php?page=arraysubs-mainadmin#/members-access/cpt-rules",
+  "fold": true,
+  "wait": 3000,
+  "click": [
+   ".arraysubs-rule-list-item__select"
+  ],
+  "hide": [
+   ".arraysubs-bottom-fixed-actions__inner-container"
+  ]
+ },
+ {
+  "name": "09-membership",
+  "url": "/product/creative-studio-membership/",
+  "as": 0,
+  "wait": 2000
+ },
+ {
+  "name": "10-cancel",
+  "url": "/wp-admin/admin.php?page=arraysubs-mainadmin#/cancellation-flow",
+  "fold": true,
+  "wait": 3000
+ }
+]
