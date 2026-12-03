@@ -884,3 +884,21 @@
 {"timestamp":"2026-11-26T03:33:48.761577+06:00","action":"move","task_id":172,"detail":"open -\u003e closed"}
 {"timestamp":"2026-11-26T03:33:48.779169+06:00","action":"move","task_id":173,"detail":"open -\u003e closed"}
 {"timestamp":"2026-11-26T03:33:48.795422+06:00","action":"move","task_id":174,"detail":"open -\u003e closed"}
+{"timestamp":"2026-12-03T17:30:19.461113+06:00","action":"create","task_id":176,"detail":"English landing pages automatically switch to the browser language"}
+{"timestamp":"2026-12-03T17:30:19.507791+06:00","action":"create","task_id":177,"detail":"Regional German and Spanish duplicates each declare separate canonicals"}
+{"timestamp":"2026-12-03T17:30:19.545312+06:00","action":"create","task_id":178,"detail":"Translated links between marketing and guides rely on JavaScript"}
+{"timestamp":"2026-12-03T17:31:09.279773+06:00","action":"edit","task_id":176,"detail":"English landing pages automatically switch to the browser language"}
+{"timestamp":"2026-12-03T17:35:16.55756+06:00","action":"move","task_id":176,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-03T17:35:16.591164+06:00","action":"edit","task_id":176,"detail":"English landing pages automatically switch to the browser language"}
+{"timestamp":"2026-12-03T17:36:59.005054+06:00","action":"edit","task_id":176,"detail":"English landing pages automatically switch to the browser language"}
+{"timestamp":"2026-12-03T17:36:59.024147+06:00","action":"move","task_id":176,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-03T17:36:59.040532+06:00","action":"move","task_id":177,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-03T17:36:59.058143+06:00","action":"edit","task_id":177,"detail":"Regional German and Spanish duplicates each declare separate canonicals"}
+{"timestamp":"2026-12-03T17:37:54.93154+06:00","action":"edit","task_id":177,"detail":"Regional German and Spanish duplicates each declare separate canonicals"}
+{"timestamp":"2026-12-03T17:37:54.951028+06:00","action":"move","task_id":177,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-03T17:37:54.96994+06:00","action":"move","task_id":178,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-03T17:37:54.986853+06:00","action":"edit","task_id":178,"detail":"Translated links between marketing and guides rely on JavaScript"}
+{"timestamp":"2026-12-03T17:42:14.206712+06:00","action":"edit","task_id":176,"detail":"English landing pages automatically switch to the browser language"}
+{"timestamp":"2026-12-03T17:42:14.221776+06:00","action":"edit","task_id":177,"detail":"Regional German and Spanish duplicates each declare separate canonicals"}
+{"timestamp":"2026-12-03T17:42:14.236227+06:00","action":"edit","task_id":178,"detail":"Translated links between marketing and guides rely on JavaScript"}
+{"timestamp":"2026-12-03T17:42:14.250807+06:00","action":"move","task_id":178,"detail":"in-progress -\u003e closed"}
