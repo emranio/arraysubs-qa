@@ -1,10 +1,12 @@
 /* ArraySubs Black Friday pitch: the homepage pitch (../home-pitch) with a sale intro, a sale act
  * and a sale end card. Text, flat shapes, colours and flat objects only.
- * Black Friday intro (master 0–2.6) -> the pitch timeline `tl` (Free act, divider, Pro act)
- * -> Black Friday act (up to 75% off, every plan) -> sale end card (holds, no loop seam).
- * Sale facts come from web-content/src/data/pricing.ts: up to 75% off Pro plans (Professional
- * Lifetime 75%, Personal Yearly 70%, Agency Lifetime 60%), ends December 10, 30-day money-back.
- * Desktop cut 1920x1200; `?layout=phone` gives the 1080x1080 cut (text on top, scene below). */
+ * Order: identity screens (master 0–ID: ArraySubs, for WooCommerce, subscriptions, memberships,
+ * one plugin) -> Black Friday sting -> the pitch timeline `tl` -> Black Friday act (up to 85% off,
+ * every plan) -> sale end card (holds, no loop seam).
+ * Sale facts (owner, 2026-11-28): up to 85% off Pro plans. Personal Lifetime 85%, Professional
+ * Lifetime 75%, Agency Lifetime 60%; ends December 10; 30-day money-back guarantee.
+ * Desktop cut 1920x1200; `?layout=phone` gives the 1080x1080 cut and `?layout=reel` the 1080x1920
+ * cut (both: text on top, scene below). */
 (async function () {
   await document.fonts.load("700 100px 'FD'");
   await document.fonts.load("700 100px 'FS'");
@@ -22,9 +24,20 @@
   const DUR = 53.0; // pitch timeline length; the intro adds INTRO seconds in front
   const INTRO = 2.6;
 
-  // ---------------------------------------------------------------- layout (desktop / phone)
+  // ---------------------------------------------------------------- layout (desktop / phone / reel)
+  // phone = 1080x1080 (scene at 0.58), reel = 1080x1920 (scene at 0.9, so scene objects keep their desktop tuning)
   const PHONE = /[?&]layout=phone\b/.test(location.search);
-  const L = PHONE ? {
+  const REEL = /[?&]layout=reel\b/.test(location.search);
+  const L = REEL ? {
+    W: 1080, H: 1920, tx: 80, tierTop: 300,
+    head: { size: 124, base: 520, max: 920, floor: 100 }, sub: { size: 56, base: 740, max: 920 }, statusTop: 790,
+    ticks: { left: 80, top: 1690, dot: 12, gap: 12, on: 44, split: 18 }, chipK: 1.1, dots: { left: 880, top: 1690 }, orange: { cx: 1050, cy: 24, r: 230 }, ring: { r: 150, sw: 34 },
+    // the reel shows more than the wide frame below and to the right, so objects parked off the wide frame are clipped at its edges
+    scene: { s: 0.9, x: 540, y: 1290 }, objClip: 'polygon(-4000px 230px, 1920px 230px, 1920px 1200px, -4000px 1200px)', flood: 5.0,
+    cx: 540, hook: { size: 118, builtBase: 880, kcBase: 950, shift: 50 }, squig: { x: 110, y: 1160, w: 200 }, squigEnd: { dx: -10, dy: 260 },
+    dv: { size: 90, base: 900, pitch: 104, max: 980 }, dvSquig: { x: 390, y: 1080, w: 300 },
+    end: { wordSize: 60, wordBase: 640, size: 86, base: 780, pitch: 84, l3Base: 950, max: 980, pillY: 1080, pillSize: 40, pillH: 76, pillPad: 30, pillMax: 960, rowGap: 92 },
+  } : PHONE ? {
     W: 1080, H: 1080, tx: 72, tierTop: 140,
     head: { size: 112, base: 332, max: 936, floor: 96 }, sub: { size: 54, base: 512, max: 936 }, statusTop: 548,
     ticks: { left: 72, top: 1036, dot: 10, gap: 10, on: 36, split: 14 }, chipK: 1.45, dots: { left: 906, top: 970 }, orange: { cx: 1048, cy: 14, r: 170 }, ring: { r: 112, sw: 28 },
@@ -81,7 +94,7 @@
   // phone: clip a group to the disc while it falls in through the white gap above the scene
   const discClip = S('clipPath', { id: 'discClipBox', clipPathUnits: 'userSpaceOnUse' }, S('defs'));
   S('circle', { cx: 0, cy: -100, r: 340 }, discClip);
-  const rimClip = (el, t0, t1) => { if (!PHONE) return; el.setAttribute('clip-path', 'none'); tl.set(el, { attr: { 'clip-path': 'url(#discClipBox)' } }, t0); tl.set(el, { attr: { 'clip-path': 'none' } }, t1); };
+  const rimClip = (el, t0, t1) => { if (!PHONE && !REEL) return; el.setAttribute('clip-path', 'none'); tl.set(el, { attr: { 'clip-path': 'url(#discClipBox)' } }, t0); tl.set(el, { attr: { 'clip-path': 'none' } }, t1); };
 
   // Baseline ratio (baseline offset from a 0.92 line box top, per px of font size).
   const baseRatio = (family, weight) => {
@@ -1006,6 +1019,7 @@
 
   // ---------------------------------------------------------------- sale helpers
   const BF_SUB = C.tint;
+  const SALE_MAX = 85; // the biggest plan discount; the burst counts up to it
   /** Small flat confetti that flies out from a centre and settles. `list` = [angle, radius, html]. */
   function confetti(cx, cy, list, parent) {
     return list.map(([a, r, html, rot]) => {
@@ -1028,7 +1042,7 @@
     `<polygon points="0,${-18 * k} ${16 * k},${12 * k} ${-16 * k},${12 * k}" fill="${C.violet}" stroke="${C.white}" stroke-width="${4 * k}" stroke-linejoin="round"/>`,
     `<circle r="${9 * k}" fill="${C.white}"/>`,
   ];
-  /** Orange starburst with UP TO / 75% / OFF. The percent counts up from 0. */
+  /** Orange starburst with UP TO / SALE_MAX% / OFF. The percent counts up from 0. */
   function saleBurst(cx, cy, R, r, parent, k = 1) {
     const g = G(cx, cy, '', parent);
     const spin = G(0, 0, `<polygon points="${burstPts(14, R, r)}" fill="${C.orange}"/>`, g);
@@ -1044,7 +1058,7 @@
     tlx.fromTo(b.spin, { rotation: 0 }, { rotation: 10 * spinFor, duration: spinFor, ease: 'none' }, t);
     tlx.fromTo(b.ring, { rotation: 0 }, { rotation: -16 * spinFor, duration: spinFor, ease: 'none' }, t);
     tlx.fromTo(b.up, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: 'power3.out' }, t + 0.18);
-    tlx.fromTo(b.v, { v: 0 }, { v: 75, duration: 0.8, ease: 'power3.out', onUpdate: () => { b.pct.textContent = `${Math.round(b.v.v)}%`; } }, t + 0.2);
+    tlx.fromTo(b.v, { v: 0 }, { v: SALE_MAX, duration: 0.8, ease: 'power3.out', onUpdate: () => { b.pct.textContent = `${Math.round(b.v.v)}%`; } }, t + 0.2);
     tlx.fromTo(b.off, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: 'back.out(2)' }, t + 0.45);
   }
   const pulse = (tlx, el, times, s = 1.05) => times.forEach((t) => {
@@ -1055,7 +1069,7 @@
   // ================================================================ BEAT 12 — Black Friday, up to 75% off 40.40–44.70
   const tierBF = div('tier', textL, `${tierCss}background:${C.orange};color:${C.white}`); tierBF.textContent = 'BLACK FRIDAY';
   gsap.set(tierBF, { scale: 0 });
-  const h12 = head(['Up to [75% off]', 'ArraySubs Pro.'], { color: C.white });
+  const h12 = head([`Up to [${SALE_MAX}% off]`, 'ArraySubs Pro.'], { color: C.white });
   const s12 = sub('Every Pro feature in every plan', { color: BF_SUB });
   const st12 = status('Ends Dec 10');
   BATON(39.95, markRect(h12), 0.5);
@@ -1108,10 +1122,11 @@
       <text x="0" y="${ny + 38}" text-anchor="middle" font-family="FS" font-weight="700" font-size="${nSize}" fill="${fg}">${name}</text>
       <text x="0" y="${ny + 68}" text-anchor="middle" font-family="FS" font-weight="600" font-size="22" fill="${fg}" fill-opacity="0.75">${term}</text>`, zMid);
   }
-  const side = { w: 184, h: 250, bg: C.white, fg: C.ink, pc: C.violet, pSize: 76, nSize: 26 };
-  const tkL = ticket(1235, 640, { ...side, pct: '70%', name: 'Personal', term: 'Yearly' });
+  // the biggest deal (Personal Lifetime, 85%) sits in front
+  const side = { w: 184, h: 250, bg: C.white, fg: C.ink, pc: C.violet, pSize: 76, nSize: 22 };
+  const tkL = ticket(1235, 640, { ...side, pct: '75%', name: 'Professional', term: 'Lifetime' });
   const tkR = ticket(1645, 640, { ...side, pct: '60%', name: 'Agency', term: 'Lifetime' });
-  const tkC = ticket(1440, 610, { w: 240, h: 310, bg: C.orange, fg: C.white, pc: C.white, pSize: 110, nSize: 30, pct: '75%', name: 'Professional', term: 'Lifetime' });
+  const tkC = ticket(1440, 610, { w: 240, h: 310, bg: C.orange, fg: C.white, pc: C.white, pSize: 110, nSize: 30, pct: `${SALE_MAX}%`, name: 'Personal', term: 'Lifetime' });
   gsap.set([tkL, tkR, tkC], { y: 760 });
 
   tl.fromTo(d13, { scale: 0 }, { scale: 1, duration: 0.6, ease: 'expo.out', svgOrigin: '1440 620', smoothOrigin: false }, 44.7);
@@ -1159,7 +1174,7 @@
 
   // sale pills: the offer, the deadline, where to buy
   const pills = [
-    [`${window.ICONS.zap}Black Friday: up to 75% off Pro`, C.orange, C.white, null],
+    [`${window.ICONS.zap}Black Friday: up to ${SALE_MAX}% off Pro`, C.orange, C.white, null],
     ['Ends December 10', C.tint, C.vs, null],
     ['subscriptionplugin.pro/pricing', C.white, C.vs, C.violet],
   ].map(([l, bg, fg, ring]) => chip('', 0, E.pillY, { bg, fg, ring, ringW: 4, size: E.pillSize, h: E.pillH, pad: E.pillPad, parent: textL, html: l }));
@@ -1191,13 +1206,14 @@
   pulse(tl, pills[0], [50.9, 52.0], 1.06);
   tl.set({}, {}, DUR);
 
-  // ================================================================ BLACK FRIDAY INTRO (master 0–INTRO)
-  const master = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  // ================================================================ BLACK FRIDAY STING (its own timeline, 0–INTRO; placed at ID)
+  const sting = gsap.timeline({ defaults: { immediateRender: false } });
   const bfL = $('bfL'), bfT = $('bfT');
   [bfL, bfT].forEach((e) => { e.style.width = `${L.W}px`; e.style.height = `${L.H}px`; });
   bfL.setAttribute('viewBox', `0 0 ${L.W} ${L.H}`);
-  const IB = PHONE
-    ? { size: 176, bases: [380, 542], tierTop: 140, bx: 540, by: 800, R: 210, r: 160, k: 0.64, sub: null, squig: null }
+  const IB = REEL
+    ? { size: 200, bases: [560, 744], tierTop: 330, bx: 540, by: 1240, R: 300, r: 228, k: 0.9, sub: 846, squig: { x: 90, y: 1010, w: 200 } }
+    : PHONE ? { size: 176, bases: [380, 542], tierTop: 140, bx: 540, by: 800, R: 210, r: 160, k: 0.64, sub: null, squig: null }
     : { size: 232, bases: [590, 806], tierTop: 268, bx: 1440, by: 620, R: 330, r: 252, k: 1, sub: 920, squig: { x: 760, y: 1000, w: 240 } };
   // ink cover with a hole that opens on the hook's pill
   const hole = { x: hookB.left + hookB.width / 2, y: hookB.top + hookB.height / 2 };
@@ -1224,28 +1240,163 @@
     gsap.set(bfSquigPath, { drawSVG: '0%' });
   }
 
-  master.fromTo(bfTier, { scale: 0 }, { scale: 1, duration: 0.35, ease: 'back.out(1.6)' }, 0.08);
-  bfChars.forEach((cs, i) => master.fromTo(cs, { yPercent: 140 }, { yPercent: 0, duration: 0.5, ease: 'expo.out', stagger: 0.035 }, 0.12 + i * 0.12));
-  burstIn(master, bfBurst, 0.4, 2.0);
-  if (bfSub) master.fromTo(bfSub.words, { yPercent: 140 }, { yPercent: 0, duration: 0.45, ease: 'power3.out' }, 0.75);
-  confIn(master, bfConf, 0.8);
-  if (bfSquigPath) master.to(bfSquigPath, { drawSVG: '100%', duration: 0.45, ease: 'power2.out' }, 0.9);
-  pulse(master, bfBurst.g, [1.35, 1.75]);
+  sting.fromTo(bfTier, { scale: 0 }, { scale: 1, duration: 0.35, ease: 'back.out(1.6)' }, 0.08);
+  bfChars.forEach((cs, i) => sting.fromTo(cs, { yPercent: 140 }, { yPercent: 0, duration: 0.5, ease: 'expo.out', stagger: 0.035 }, 0.12 + i * 0.12));
+  burstIn(sting, bfBurst, 0.4, 2.0);
+  if (bfSub) sting.fromTo(bfSub.words, { yPercent: 140 }, { yPercent: 0, duration: 0.45, ease: 'power3.out' }, 0.75);
+  confIn(sting, bfConf, 0.8);
+  if (bfSquigPath) sting.to(bfSquigPath, { drawSVG: '100%', duration: 0.45, ease: 'power2.out' }, 0.9);
+  pulse(sting, bfBurst.g, [1.35, 1.75]);
   // exit, then the hole opens on the hook
-  master.to(bfChars.flat(), { yPercent: -140, duration: 0.3, ease: 'power3.in', stagger: 0.01 }, 1.9);
-  if (bfSub) master.to(bfSub.words, { yPercent: -140, duration: 0.3, ease: 'power3.in' }, 1.9);
-  master.to(bfTier, { scale: 0, duration: 0.25, ease: 'back.in(1.7)' }, 1.95);
-  master.to(bfBurst.g, { scale: 0, rotation: 60, duration: 0.35, ease: 'back.in(1.6)' }, 1.95);
-  confOut(master, bfConf, 1.95);
-  if (bfSquigPath) master.to(bfSquigPath, { drawSVG: '0%', duration: 0.3, ease: 'power2.in' }, 1.95);
-  master.fromTo(bfHole, { attr: { r: 0 } }, { attr: { r: holeR }, duration: 0.45, ease: 'expo.inOut' }, 2.2);
-  master.set([bfL, bfT], { visibility: 'hidden' }, INTRO + 0.05);
+  sting.to(bfChars.flat(), { yPercent: -140, duration: 0.3, ease: 'power3.in', stagger: 0.01 }, 1.9);
+  if (bfSub) sting.to(bfSub.words, { yPercent: -140, duration: 0.3, ease: 'power3.in' }, 1.9);
+  sting.to(bfTier, { scale: 0, duration: 0.25, ease: 'back.in(1.7)' }, 1.95);
+  sting.to(bfBurst.g, { scale: 0, rotation: 60, duration: 0.35, ease: 'back.in(1.6)' }, 1.95);
+  confOut(sting, bfConf, 1.95);
+  if (bfSquigPath) sting.to(bfSquigPath, { drawSVG: '0%', duration: 0.3, ease: 'power2.in' }, 1.95);
+  sting.fromTo(bfHole, { attr: { r: 0 } }, { attr: { r: holeR }, duration: 0.45, ease: 'expo.inOut' }, 2.2);
+  sting.set([bfL, bfT], { visibility: 'hidden' }, INTRO + 0.05);
 
+  // ================================================================ IDENTITY OPENING (master 0–ID): what ArraySubs is
+  // ArraySubs, for WooCommerce -> Subscriptions -> Memberships -> both in one plugin, then an
+  // ink iris opens onto the Black Friday sting.
+  const ID = 6.2;
+  const master = gsap.timeline({ paused: true, defaults: { immediateRender: false } });
+  const idL = $('idL'), idT = $('idT');
+  [idL, idT].forEach((e) => { e.style.width = `${L.W}px`; e.style.height = `${L.H}px`; });
+  idL.setAttribute('viewBox', `0 0 ${L.W} ${L.H}`);
+  const idHoleR = Math.hypot(L.W, L.H) / 2 + 24;
+  const dotsSvg = Array.from({ length: 15 }, (_, i) => `<circle cx="${L.dots.left + (i % 5) * 34 + 6}" cy="${L.dots.top + Math.floor(i / 5) * 34 + 6}" r="6" fill="${C.dot}"/>`).join('');
+  idL.innerHTML = `<defs><mask id="idMask" maskUnits="userSpaceOnUse" x="0" y="0" width="${L.W}" height="${L.H}"><rect width="${L.W}" height="${L.H}" fill="#fff"/><circle id="idHole" cx="${L.W / 2}" cy="${L.H / 2}" r="0" fill="#000"/></mask></defs>
+    <g id="idScene" mask="url(#idMask)"><rect width="${L.W}" height="${L.H}" fill="${C.white}"/><g id="idRing">${ringG.innerHTML}</g>
+    <circle id="idOrange" cx="${L.orange.cx}" cy="${L.orange.cy}" r="${L.orange.r}" fill="${C.orange}"/>${dotsSvg}</g>`;
+  const idHole = idL.querySelector('#idHole'), idScene = idL.querySelector('#idScene');
+  const idRing = idL.querySelector('#idRing'), idOrange = idL.querySelector('#idOrange');
+  gsap.set(idRing, { svgOrigin: '0 0' }); gsap.set(idOrange, { svgOrigin: `${L.orange.cx} ${L.orange.cy}` });
+  const IDL = REEL
+    ? { tierTop: 700, word: { size: 180, base: 960 }, big: { size: 150, base: 1060, max: 960 }, subBase: 1170, subSize: 50, obj: { y: 790, k: 0.95 }, one: { size: 82, base: 1000, max: 980 }, objOne: { y: 800, k: 0.75, dx: 170 } }
+    : PHONE ? { tierTop: 300, word: { size: 172, base: 566 }, big: { size: 150, base: 610, max: 940 }, subBase: 724, subSize: 48, obj: { y: 330, k: 0.82 }, one: { size: 80, base: 560, max: 980 }, objOne: { y: 330, k: 0.62, dx: 150 } }
+    : { tierTop: 352, word: { size: 250, base: 702 }, big: { size: 210, base: 704, max: 1500 }, subBase: 842, subSize: 56, obj: { y: 372, k: 1 }, one: { size: 132, base: 640, max: 1600 }, objOne: { y: 372, k: 0.78, dx: 190 } };
+  const idDeco = S('g', {}, idScene);
+  // the marker pill under each key word (created first, so it sits under the words)
+  const idPill = div('', idT, `position:absolute;left:0;top:0;width:10px;height:10px;border-radius:999px;background:${C.violet}`);
+  gsap.set(idPill, { scaleX: 0, transformOrigin: '0% 50%' });
+  const idSub = (str) => text({ lines: [str], size: IDL.subSize, base: IDL.subBase, align: 'center', family: 'FS', weight: 600, color: C.ink3, tracking: '-0.01em', maxW: IDL.big.max, parent: idT });
+  const chars = (t) => {
+    const cs = [];
+    t.words.forEach((w) => { const x = w.textContent; w.textContent = ''; [...x].forEach((ch) => { const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = ch; w.appendChild(sp); cs.push(sp); }); });
+    gsap.set(t.words, { yPercent: 0 }); gsap.set(cs, { yPercent: 140 });
+    return cs;
+  };
+  const loopSvg = (k) => {
+    const r = 100 * k, [hx, hy] = polar(r, 255);
+    return `<path d="${arcPath(0, 0, r, -75, 255)}" fill="none" stroke="${C.violet}" stroke-width="${22 * k}" stroke-linecap="round"/>${arrowHead(hx, hy, 345, 30 * k, C.violet)}<circle r="${30 * k}" fill="${C.orange}"/>`;
+  };
+  const lockSvg = (k) => `<path class="sh" d="M${-44 * k} ${-20 * k} V${-58 * k} a${44 * k} ${44 * k} 0 0 1 ${88 * k} 0 V${-20 * k}" fill="none" stroke="${C.ink}" stroke-width="${16 * k}" stroke-linecap="round"/>
+    <rect x="${-80 * k}" y="${-24 * k}" width="${160 * k}" height="${124 * k}" rx="${22 * k}" fill="${C.violet}" stroke="${C.ink}" stroke-width="${8 * k}"/>
+    <circle cy="${24 * k}" r="${16 * k}" fill="${C.white}"/><rect x="${-7 * k}" y="${28 * k}" width="${14 * k}" height="${36 * k}" rx="${7 * k}" fill="${C.white}"/>`;
+
+  // screen 1: ArraySubs, for WooCommerce
+  const forWoo = div('tier', idT, `white-space:nowrap;left:${L.cx}px;top:${IDL.tierTop}px;background:${C.white};border:4px solid ${C.ink};color:${C.ink}`); forWoo.textContent = 'FOR WOOCOMMERCE';
+  gsap.set(forWoo, { xPercent: -50, scale: 0, transformOrigin: '50% 50%' });
+  const idWord = text({ lines: ['ArraySubs'], size: IDL.word.size, base: IDL.word.base, align: 'center', maxW: 0, parent: idT });
+  const idWordC = chars(idWord);
+  const wr = rectOf(idWord.lines[0].lw), wk = IDL.word.size / 250;
+  const idBurst = G(wr.left + wr.width + 26 * wk, wr.top + wr.height * 0.14, `<polygon points="${burstPts(12, 62 * wk, 44 * wk)}" fill="${C.orange}"/>`, idDeco);
+  const idSquig = G(wr.left + 10 * wk, wr.top + wr.height + 84 * wk, `<path d="${zig(220 * wk)}" fill="none" stroke="${C.violet}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`, idDeco);
+  const idSquigP = idSquig.querySelector('path');
+  gsap.set(idBurst, { scale: 0 }); gsap.set(idSquigP, { drawSVG: '0%' });
+
+  // screen 2: subscriptions
+  const iS2 = text({ lines: ['[Subscriptions]'], size: IDL.big.size, base: IDL.big.base, align: 'center', maxW: IDL.big.max, parent: idT });
+  const iS2sub = idSub('Renewals, trials and subscription boxes');
+  const idLoop = G(L.cx, IDL.obj.y, loopSvg(IDL.obj.k), idDeco);
+  const idLoopArc = idLoop.querySelector('path'), idLoopHead = idLoop.querySelector('polygon'), idLoopDot = idLoop.querySelector('circle');
+  gsap.set(idLoopArc, { drawSVG: '0%' }); gsap.set([idLoopHead, idLoopDot], { scale: 0, transformOrigin: '50% 50%' });
+
+  // screen 3: memberships
+  const iS3 = text({ lines: ['[Memberships]'], size: IDL.big.size, base: IDL.big.base, align: 'center', maxW: IDL.big.max, parent: idT });
+  const iS3sub = idSub('Members areas, locked content and drip');
+  const lk = IDL.obj.k;
+  const idLock = G(L.cx, IDL.obj.y + 20 * lk, lockSvg(lk), idDeco);
+  const idShackle = idLock.querySelector('.sh');
+  gsap.set(idLock, { scale: 0 });
+
+  // screen 4: both, in one plugin
+  const iS4 = text({ lines: ['Subscriptions & memberships', 'in [one plugin].'], size: IDL.one.size, base: IDL.one.base, pitch: IDL.one.size, align: 'center', maxW: IDL.one.max, parent: idT });
+  const O = IDL.objOne;
+  const idLoop2 = G(L.cx - O.dx, O.y, loopSvg(O.k), idDeco);
+  const idPlus = G(L.cx, O.y, `<path d="M${-26 * O.k} 0 H${26 * O.k} M0 ${-26 * O.k} V${26 * O.k}" stroke="${C.ink}" stroke-width="${14 * O.k}" stroke-linecap="round"/>`, idDeco);
+  const idLock2 = G(L.cx + O.dx, O.y + 20 * O.k, lockSvg(O.k), idDeco);
+  const r2 = brect(iS2.marks[0].r, iS2.size), r3 = brect(iS3.marks[0].r, iS3.size), r4 = brect(iS4.marks[0].r, iS4.size);
+  const bk = IDL.one.size / 168;
+  // tucked behind the pill's lower right corner, clear of the line above
+  const idBurst2 = G(r4.left + r4.width - 14 * bk, r4.top + r4.height - 6 * bk, `<polygon points="${burstPts(12, 84 * bk, 60 * bk)}" fill="${C.orange}"/>`, idDeco);
+  gsap.set([idLoop2, idPlus, idLock2, idBurst2], { scale: 0 });
+  gsap.set(idPill, px(r2));
+
+  const mIN = (els, t, d = 0.5, st = 0.04) => master.fromTo(els, { yPercent: 140 }, { yPercent: 0, duration: d, ease: 'expo.out', stagger: st }, t);
+  const mOUT = (els, t, st = 0.02) => master.to(els, { yPercent: -140, duration: 0.3, ease: 'power3.in', stagger: st }, t);
+  const beatO = (t) => { master.to(idOrange, { scale: 1.035, duration: 0.2, ease: 'power2.out' }, t); master.to(idOrange, { scale: 1, duration: 0.35, ease: 'power2.inOut' }, t + 0.2); };
+  master.fromTo(idRing, { rotation: -60 }, { rotation: 0, duration: ID, ease: 'none' }, 0);
+
+  // screen 1 (0–1.4)
+  master.fromTo(forWoo, { scale: 0 }, { scale: 1, duration: 0.35, ease: 'back.out(1.6)' }, 0.1);
+  mIN(idWordC, 0.18, 0.55, 0.035);
+  master.fromTo(idBurst, { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.45, ease: 'back.out(1.8)' }, 0.55);
+  master.to(idSquigP, { drawSVG: '100%', duration: 0.45, ease: 'power2.out' }, 0.6);
+  beatO(0.65);
+  mOUT(idWordC, 1.2, 0.012);
+  master.to(forWoo, { scale: 0, duration: 0.25, ease: 'back.in(1.7)' }, 1.2);
+  master.to(idBurst, { scale: 0, rotation: 60, duration: 0.3, ease: 'back.in(1.7)' }, 1.2);
+  master.to(idSquigP, { drawSVG: '0%', duration: 0.3, ease: 'power2.in' }, 1.2);
+
+  // screen 2 (1.4–2.85)
+  master.fromTo(idPill, { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: 'power3.out' }, 1.4);
+  mIN(iS2.words, 1.5, 0.5, 0);
+  master.to(idLoopArc, { drawSVG: '100%', duration: 0.5, ease: 'power2.inOut' }, 1.45);
+  master.to(idLoopDot, { scale: 1, duration: 0.3, ease: 'back.out(2.2)' }, 1.75);
+  master.to(idLoopHead, { scale: 1, duration: 0.2, ease: 'back.out(2)' }, 1.92);
+  master.fromTo(idLoop, { rotation: 0 }, { rotation: 360, duration: 0.55, ease: 'power3.inOut' }, 2.0);
+  mIN(iS2sub.words, 1.7, 0.45, 0);
+  beatO(1.55);
+  master.to(iS2.words, { yPercent: 140, duration: 0.3, ease: 'power3.out' }, 2.65); // sinks into the pill
+  mOUT(iS2sub.words, 2.65);
+  master.to(idLoop, { scale: 0, duration: 0.3, ease: 'back.in(1.7)' }, 2.65);
+  master.to(idPill, { ...px(r3), duration: 0.45, ease: 'power3.inOut' }, 2.65);
+  master.set(idPill, { backgroundColor: C.orange }, 2.96);
+
+  // screen 3 (2.85–4.35)
+  mIN(iS3.words, 3.05, 0.5, 0);
+  master.fromTo(idLock, { scale: 0 }, { scale: 1, duration: 0.4, ease: 'back.out(1.8)' }, 3.0);
+  master.to(idShackle, { y: -26 * lk, duration: 0.3, ease: 'back.out(3)' }, 3.5); // unlocked
+  mIN(iS3sub.words, 3.25, 0.45, 0);
+  beatO(3.1);
+  master.to(iS3.words, { yPercent: 140, duration: 0.3, ease: 'power3.out' }, 4.1);
+  mOUT(iS3sub.words, 4.1);
+  master.to(idLock, { scale: 0, duration: 0.3, ease: 'back.in(1.7)' }, 4.1);
+  master.to(idPill, { ...px(r4), duration: 0.45, ease: 'power3.inOut' }, 4.1);
+  master.set(idPill, { backgroundColor: C.violet }, 4.41);
+
+  // screen 4 (4.35–5.8): subscriptions + memberships, one plugin
+  iS4.lines.forEach((l, i) => mIN(l.words, 4.42 + i * 0.1, 0.55, 0.04));
+  master.fromTo(idLoop2, { scale: 0 }, { scale: 1, duration: 0.35, ease: 'back.out(1.8)' }, 4.5);
+  master.fromTo(idPlus, { scale: 0, rotation: -90 }, { scale: 1, rotation: 0, duration: 0.35, ease: 'back.out(2)' }, 4.6);
+  master.fromTo(idLock2, { scale: 0 }, { scale: 1, duration: 0.35, ease: 'back.out(1.8)' }, 4.7);
+  master.fromTo(idBurst2, { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.4, ease: 'back.out(1.8)' }, 4.8);
+  beatO(4.6);
+  mOUT(iS4.words, 5.5, 0.015);
+  master.to(idPill, { scaleX: 0, transformOrigin: '100% 50%', duration: 0.3, ease: 'power3.in' }, 5.55);
+  master.to([idLoop2, idPlus, idLock2, idBurst2], { scale: 0, duration: 0.28, ease: 'back.in(1.7)', stagger: 0.03 }, 5.5);
+  // an ink iris opens onto the Black Friday sting
+  master.fromTo(idHole, { attr: { r: 0 } }, { attr: { r: idHoleR }, duration: 0.45, ease: 'expo.inOut' }, 5.84);
+  master.set([idL, idT], { visibility: 'hidden' }, ID + 0.1);
   // ---------------------------------------------------------------- expose
   tl.seek(0, false);
   tl.paused(false);
-  master.add(tl, INTRO);
-  const TOTAL = INTRO + DUR;
+  master.add(sting, ID);
+  master.add(tl, ID + INTRO);
+  const TOTAL = ID + INTRO + DUR;
   master.set({}, {}, TOTAL);
   master.seek(0, false);
   window.__duration = TOTAL;

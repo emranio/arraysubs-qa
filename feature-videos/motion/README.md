@@ -18,6 +18,18 @@ objects (brand rules in `AGENTS.md`, "Image Generation Style").
   home pitch, then an "up to 75% off" act, a plan-tickets act and a sale end card (holds, no loop).
   It shares `home-pitch/vendor/`. Sale facts come from `web-content/src/data/pricing.ts`; update
   the copy there first if the offer changes. Not published to the site: render it to a file.
+  Three cuts: wide (default), `--query=layout=phone --w=1080 --h=1080` and
+  `--query=layout=reel --w=1080 --h=1920`. `bf-pitch/music.mjs <out.wav>` writes the original
+  synth score (no samples; tempo puts the 6.2 s and 48.8 s drops on bar lines, SFX on exact video
+  event times). Retime both if the timeline changes. Mux:
+  `ffmpeg -i cut.mp4 -i music.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest out.mp4`.
+- `member-pitch/`: Member Access + content gate pitch (2026, 60.2 s, holds on the end card). Same three
+  cuts and the same mux. Unlike the other pieces it is split: `pitch.js` is the kit (layout, text,
+  baton, discs, floods, visitor, shapes) plus the persistent layer (ring, orange heartbeat, dots,
+  ticks, FREE/PRO tier chip, use-case chip); `seg/*.js` hold the beats and are built in timeline
+  order. The header of `pitch.js` documents the kit API. `STORYBOARD.md` holds every time, line of
+  copy and fact source. `music.mjs <out.wav>` writes the score (B minor, 141.18 BPM, bar 0 at
+  2.40 s, so every beat starts on a bar line). Not published to the site: render it to a file.
 
 ## Commands
 

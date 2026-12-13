@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ArraySubs Black Friday ad stills</title>
+<!--
+  Static Meta ad stills for the Black Friday + Cyber Monday campaign.
+  Same type, palette and shapes as ../bf-pitch. Render with ./render.mjs.
+  Query: ?v=offer|value|subs-offer|subs-value&w=1080&h=1080 (1080x1350 and 1080x1920 also supported).
+  9:16 keeps copy inside the Reels/Stories safe zone (top 250px, bottom 620px clear).
+-->
+<style>
+  @font-face { font-family: 'FD'; src: url('../home-pitch/vendor/funnel-display-latin-wght-normal.woff2') format('woff2'); font-weight: 300 800; }
+  @font-face { font-family: 'FS'; src: url('../home-pitch/vendor/funnel-sans-latin-wght-normal.woff2') format('woff2'); font-weight: 300 800; }
+  :root {
+    --violet: #7E43F6; --tint: #EFE8FE; --orange: #FF4D00; --o100: #FFE3D5;
+    --ink: #14100B; --dot: #C7AEFB; --sub-dark: #D9D3CC; --white: #FFFFFF;
+  }
+  html, body { margin: 0; padding: 0; }
+  #stage { position: relative; overflow: hidden; font-family: 'FS', sans-serif; -webkit-font-smoothing: antialiased; }
+  #stage.offer { background: var(--ink); color: var(--white); }
+  #stage.value { background: var(--white); color: var(--ink); }
+  svg.deco { position: absolute; left: 0; top: 0; }
+  #safe { position: absolute; left: 0; right: 0; display: flex; flex-direction: column; justify-content: center; box-sizing: border-box; padding: 0 88px; }
+
+  .tier { align-self: flex-start; display: inline-flex; align-items: center; height: 64px; padding: 0 26px; border-radius: 999px;
+          background: var(--orange); color: var(--white); font: 700 30px/1 'FS', sans-serif; letter-spacing: 0.09em; white-space: nowrap; }
+  .h1 { font-family: 'FD', sans-serif; font-weight: 700; letter-spacing: -0.045em; line-height: 0.98; margin: 34px 0 0; }
+  .h1 .row { display: block; white-space: nowrap; }
+  .mark { display: inline-block; border-radius: 999px; padding: 0.02em 0.2em 0.1em; margin: 0 -0.04em; line-height: 0.92; }
+  .offer .mark { background: var(--orange); color: var(--white); }
+  .value .mark { background: var(--violet); color: var(--white); }
+  .sub { font: 500 40px/1.25 'FS', sans-serif; letter-spacing: -0.005em; margin-top: 26px; }
+  .offer .sub { color: var(--sub-dark); }
+
+  .status { display: flex; align-items: center; gap: 16px; margin-top: 40px; }
+  .status .disc { width: 74px; height: 74px; border-radius: 50%; background: var(--orange); display: grid; place-items: center; color: var(--white); flex: none; }
+  .status .disc svg { width: 38px; height: 38px; }
+  .status .pill { height: 74px; padding: 0 30px; border-radius: 999px; background: var(--orange); color: var(--white); display: flex; align-items: center;
+                  font: 700 38px/1 'FS', sans-serif; letter-spacing: -0.01em; white-space: nowrap; }
+  .url { font: 700 32px/1 'FS', sans-serif; letter-spacing: 0.01em; opacity: 0.92; }
+
+  /* value variant */
+  .brand { font: 700 44px/1 'FD', sans-serif; letter-spacing: -0.04em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; }
+  .chip { display: inline-flex; align-items: center; gap: 12px; height: 66px; padding: 0 26px 0 20px; border-radius: 999px; background: var(--tint); color: var(--violet);
+          font: 700 32px/1 'FS', sans-serif; white-space: nowrap; }
+  .chip svg { width: 32px; height: 32px; flex: none; }
+  .bar { display: flex; align-items: center; gap: 12px; align-self: flex-start; height: 76px; padding: 0 30px 0 24px; border-radius: 999px; background: var(--orange);
+         color: var(--white); font: 700 31px/1 'FS', sans-serif; white-space: nowrap; margin-top: 44px; }
+  .bar svg { width: 36px; height: 36px; }
+  .ends { align-self: flex-start; display: inline-flex; align-items: center; height: 62px; padding: 0 28px; border-radius: 999px; background: var(--tint); color: var(--violet);
+          font: 700 32px/1 'FS', sans-serif; margin-top: 16px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="../bf-pitch/icons.js"></script>
+<script>
+(() => {
+  const q = new URLSearchParams(location.search);
+  const V = q.get('v') || 'offer';
+  const W = Number(q.get('w') || 1080);
+  const H = Number(q.get('h') || 1080);
+  const C = { violet: '#7E43F6', orange: '#FF4D00', ink: '#14100B', dot: '#C7AEFB', white: '#FFFFFF', o100: '#FFE3D5' };
+  // Sales-campaign variants reuse the dark (offer) and light (value) looks.
+  const BASE = { 'subs-offer': 'offer', 'subs-value': 'value' }[V] || V;
+  const stage = document.getElementById('stage');
+  stage.className = BASE;
+  stage.style.width = `${W}px`; stage.style.height = `${H}px`;
+
+  // Copy sits in a safe band; 9:16 keeps Reels/Stories UI clear.
+  const tall = H / W > 1.6;
+  const safeTop = tall ? 250 : 0;
+  const safeBottom = tall ? 620 : 0;
+
+  const icon = (name) => window.ICONS[name].replace('<svg ', '<svg aria-hidden="true" ');
+  const burstPts = (n, R, r) => Array.from({ length: n * 2 }, (_, i) => {
+    const a = (Math.PI * i) / n - Math.PI / 2; const rr = i % 2 ? r : R;
+    return `${(Math.cos(a) * rr).toFixed(1)},${(Math.sin(a) * rr).toFixed(1)}`;
+  }).join(' ');
+  const zig = (w = 200) => `M0 0 q${w / 12} -30 ${w / 6} 0 t${w / 6} 0 t${w / 6} 0 t${w / 6} 0 t${w / 6} 0 t${w / 6} 0`;
+  const dots = (x, y, cols, rows, gap, r, fill) => {
+    let s = '';
+    for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) s += `<circle cx="${x + i * gap}" cy="${y + j * gap}" r="${r}" fill="${fill}"/>`;
+    return s;
+  };
+
+  // ---- background corner motifs (shared by both variants, like the video)
+  const ringStroke = C.violet;
+  const squigStroke = BASE === 'offer' ? C.white : C.ink;
+  let deco = '';
+  deco += `<circle cx="${W - 40}" cy="40" r="210" fill="${C.orange}"/>`;                                   // orange disc, top-right
+  deco += `<circle cx="-10" cy="-10" r="150" fill="none" stroke="${ringStroke}" stroke-width="30"/>`;       // violet ring, top-left
+  if (BASE === 'value') deco += dots(W - 250, H - 150, 6, 3, 34, 7, C.dot);                                  // dot grid, bottom-right (offer uses the burst there)
+  deco += `<path d="${zig(150)}" transform="translate(88 ${H - 90})" fill="none" stroke="${squigStroke}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+  // ---- content
+  const safe = document.createElement('div');
+  safe.id = 'safe';
+  safe.style.top = `${safeTop}px`;
+  safe.style.bottom = `${safeBottom}px`;
+
+  if (V === 'offer') {
+    const h1Size = 128;
+    safe.innerHTML = `
+      <div class="tier">BLACK FRIDAY + CYBER MONDAY</div>
+      <div class="h1" style="font-size:${h1Size}px">
+        <span class="row">Up to <span class="mark">85% off</span></span>
+        <span class="row">ArraySubs Pro.</span>
+      </div>
+      <div class="sub">Lifetime plans for the WooCommerce<br>subscription plugin. Pay once.</div>
+      <div class="status"><span class="disc">${icon('calendar-clock')}</span><span class="pill">Ends Dec 10</span></div>`;
+    // starburst: lifetime / pay once (adds a fact instead of repeating the %)
+    const R = 168, r = 130;
+    const bx = W - 88 - R + 20;
+    const by = tall ? H - safeBottom - R - 10 : H - R - 60;
+    deco += `<g transform="translate(${bx} ${by}) rotate(-8)">
+      <polygon points="${burstPts(14, R, r)}" fill="${C.orange}"/>
+      <circle r="${r - 18}" fill="none" stroke="${C.white}" stroke-width="5" stroke-dasharray="3 17" stroke-linecap="round"/>
+      <text x="0" y="-26" text-anchor="middle" font-family="FS" font-weight="700" font-size="28" letter-spacing="4" fill="${C.white}">PAY ONCE</text>
+      <text x="0" y="34" text-anchor="middle" font-family="FD" font-weight="700" font-size="54" letter-spacing="-2" fill="${C.white}">LIFETIME</text>
+    </g>`;
+  } else if (V === 'subs-offer') {
+    // Sales campaign: WooCommerce subscriptions + memberships, deal in the burst.
+    const h1Size = 96;
+    safe.innerHTML = `
+      <div class="tier">BLACK FRIDAY + CYBER MONDAY</div>
+      <div class="h1" style="font-size:${h1Size}px">
+        <span class="row">Sell subscriptions</span>
+        <span class="row">&amp; <span class="mark">memberships</span></span>
+        <span class="row">with WooCommerce.</span>
+      </div>
+      <div class="sub">ArraySubs Pro for WordPress.<br>Lifetime plans on sale.</div>
+      <div class="status"><span class="disc">${icon('calendar-clock')}</span><span class="pill">Ends Dec 10</span></div>`;
+    const R = 168, r = 130;
+    const bx = W - 88 - R + 20;
+    const by = tall ? H - safeBottom - R - 10 : H - R - 60;
+    deco += `<g transform="translate(${bx} ${by}) rotate(-8)">
+      <polygon points="${burstPts(14, R, r)}" fill="${C.orange}"/>
+      <circle r="${r - 18}" fill="none" stroke="${C.white}" stroke-width="5" stroke-dasharray="3 17" stroke-linecap="round"/>
+      <text x="0" y="-26" text-anchor="middle" font-family="FS" font-weight="700" font-size="28" letter-spacing="4" fill="${C.white}">UP TO</text>
+      <text x="0" y="34" text-anchor="middle" font-family="FD" font-weight="700" font-size="58" letter-spacing="-2" fill="${C.white}">85% OFF</text>
+    </g>`;
+  } else if (V === 'subs-value') {
+    const h1Size = 84;
+    safe.innerHTML = `
+      <div class="brand">ArraySubs</div>
+      <div class="h1" style="font-size:${h1Size}px;margin-top:26px">
+        <span class="row">The WooCommerce</span>
+        <span class="row">subscriptions &amp;</span>
+        <span class="row"><span class="mark">membership</span> plugin.</span>
+      </div>
+      <div class="chips">
+        <span class="chip">${icon('refresh-cw')}Subscription products</span>
+        <span class="chip">${icon('key-round')}Memberships</span>
+        <span class="chip">${icon('lock')}Members-only content</span>
+        <span class="chip">${icon('calendar-days')}Content drip</span>
+      </div>
+      <div class="bar">${icon('zap')}Black Friday + Cyber Monday: up to 85% off Pro</div>
+      <div class="ends">Ends December 10</div>`;
+  } else {
+    const h1Size = 84;
+    safe.innerHTML = `
+      <div class="brand">ArraySubs</div>
+      <div class="h1" style="font-size:${h1Size}px;margin-top:26px">
+        <span class="row">The WooCommerce</span>
+        <span class="row">subscription plugin</span>
+        <span class="row">built to <span class="mark">keep customers</span>.</span>
+      </div>
+      <div class="chips">
+        <span class="chip">${icon('refresh-cw')}Renewals</span>
+        <span class="chip">${icon('key-round')}Memberships</span>
+        <span class="chip">${icon('heart-handshake')}Cancel save offers</span>
+        <span class="chip">${icon('wallet')}Store credit</span>
+      </div>
+      <div class="bar">${icon('zap')}Black Friday + Cyber Monday: up to 85% off Pro</div>
+      <div class="ends">Ends December 10</div>`;
+  }
+
+  stage.innerHTML = `<svg class="deco" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${deco}</svg>`;
+  stage.appendChild(safe);
+  window.__ready = true;
+})();
+</script>
+</body>
+</html>
