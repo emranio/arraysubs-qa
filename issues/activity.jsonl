@@ -911,3 +911,4 @@
 {"timestamp":"2026-12-13T15:38:50.671462+06:00","action":"move","task_id":180,"detail":"open -\u003e in-progress"}
 {"timestamp":"2026-12-13T15:52:41.337862+06:00","action":"edit","task_id":180,"detail":"Variation titles show HTML in member and retention views"}
 {"timestamp":"2026-12-13T15:52:41.355204+06:00","action":"move","task_id":180,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T13:07:35.426961+06:00","action":"create","task_id":181,"detail":"Cart shows a next charge after a fixed membership expires"}
