@@ -1,0 +1,124 @@
+
+> arraysubspro@1.3.3 build
+> NODE_ENV=production wp-scripts build && npm run make-pot
+
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+assets by path admin/ 2.12 MiB 56 assets
+assets by path *.css 91.6 KiB
+  assets by status 80.8 KiB [compared for emit] 16 assets
+  assets by status 10.9 KiB [emitted] 2 assets
+assets by path *.js 69.2 KiB
+  asset checkout-builder-frontend.js 39.2 KiB [compared for emit] [minimized] (name: checkout-builder-frontend)
+  asset customer-portal-pro.js 7.52 KiB [compared for emit] [minimized] (name: customer-portal-pro)
+  + 7 assets
+assets by path *.php 801 bytes
+  asset checkout-builder-frontend.asset.php 93 bytes [compared for emit] (name: checkout-builder-frontend)
+  asset customer-portal-pro.asset.php 93 bytes [compared for emit] (name: customer-portal-pro)
+  + 7 assets
+asset i18n-manifest.json 13.5 KiB [compared for emit]
+Entrypoint admin/fixed-period-membership 2.85 KiB = admin/fixed-period-membership.css 357 bytes admin/fixed-period-membership.js 2.06 KiB admin/fixed-period-membership-rtl.css 357 bytes admin/fixed-period-membership.asset.php 93 bytes
+Entrypoint admin/flexible-renewal-sync 18.9 KiB = admin/flexible-renewal-sync.css 5.13 KiB admin/flexible-renewal-sync.js 8.52 KiB admin/flexible-renewal-sync-rtl.css 5.13 KiB admin/flexible-renewal-sync.asset.php 93 bytes
+Entrypoint admin/feature-manager 82.2 KiB = admin/feature-manager.css 21 KiB admin/feature-manager.js 40 KiB admin/feature-manager-rtl.css 21 KiB admin/feature-manager.asset.php 136 bytes
+Entrypoint admin/analytics-orders 5.9 KiB = admin/analytics-orders.js 5.76 KiB admin/analytics-orders.asset.php 135 bytes
+Entrypoint admin/analytics-products-variations 971 bytes = admin/analytics-products-variations.js 866 bytes admin/analytics-products-variations.asset.php 105 bytes
+Entrypoint admin/analytics-revenue 3.71 KiB = admin/analytics-revenue.js 3.59 KiB admin/analytics-revenue.asset.php 125 bytes
+Entrypoint admin/analytics-order-list 10.6 KiB = admin/analytics-order-list.css 4.84 KiB admin/analytics-order-list.js 874 bytes admin/analytics-order-list-rtl.css 4.84 KiB admin/analytics-order-list.asset.php 84 bytes
+Entrypoint admin/analytics-customers 1.99 KiB = admin/analytics-customers.js 1.88 KiB admin/analytics-customers.asset.php 105 bytes
+Entrypoint admin/analytics-overview 27 KiB = admin/analytics-overview.css 5.12 KiB admin/analytics-overview.js 16.6 KiB admin/analytics-overview-rtl.css 5.12 KiB admin/analytics-overview.asset.php 173 bytes
+Entrypoint admin/ai-insights [big] 510 KiB = admin/ai-insights.css 20.3 KiB admin/ai-insights.js 469 KiB admin/ai-insights-rtl.css 20.3 KiB admin/ai-insights.asset.php 156 bytes
+Entrypoint customer-portal-pro 16.1 KiB = customer-portal-pro.css 4.23 KiB customer-portal-pro.js 7.52 KiB customer-portal-pro-rtl.css 4.23 KiB customer-portal-pro.asset.php 93 bytes
+Entrypoint early-renew-portal 12.9 KiB = early-renew-portal.css 2.97 KiB early-renew-portal.js 6.84 KiB early-renew-portal-rtl.css 2.97 KiB early-renew-portal.asset.php 93 bytes
+Entrypoint feature-manager-frontend 2.25 KiB = feature-manager-frontend.css 751 bytes feature-manager-frontend.js 714 bytes feature-manager-frontend-rtl.css 751 bytes feature-manager-frontend.asset.php 84 bytes
+Entrypoint fixed-period-membership 1.28 KiB = fixed-period-membership.css 97 bytes fixed-period-membership.js 1.01 KiB fixed-period-membership-rtl.css 97 bytes fixed-period-membership.asset.php 84 bytes
+Entrypoint admin/checkout-builder 61.8 KiB = admin/checkout-builder.css 30.9 KiB admin/checkout-builder.js 0 bytes admin/checkout-builder-rtl.css 30.9 KiB admin/checkout-builder.asset.php 84 bytes
+Entrypoint checkout-builder-frontend 79.4 KiB = checkout-builder-frontend.css 20.1 KiB checkout-builder-frontend.js 39.2 KiB checkout-builder-frontend-rtl.css 20.1 KiB checkout-builder-frontend.asset.php 93 bytes
+Entrypoint admin/flexible-subscription 7.96 KiB = admin/flexible-subscription.css 1.72 KiB admin/flexible-subscription.js 4.43 KiB admin/flexible-subscription-rtl.css 1.72 KiB admin/flexible-subscription.asset.php 93 bytes
+Entrypoint flexible-subscription 11.3 KiB = flexible-subscription.css 3.21 KiB flexible-subscription.js 4.74 KiB flexible-subscription-rtl.css 3.21 KiB flexible-subscription.asset.php 93 bytes
+Entrypoint admin/tiered-pricing 194 KiB = admin/tiered-pricing.css 50.9 KiB admin/tiered-pricing.js 91.9 KiB admin/tiered-pricing-rtl.css 50.9 KiB admin/tiered-pricing.asset.php 156 bytes
+Entrypoint tiered-pricing-frontend 12.8 KiB = tiered-pricing-frontend.css 5.44 KiB tiered-pricing-frontend.js 1.89 KiB tiered-pricing-frontend-rtl.css 5.44 KiB tiered-pricing-frontend.asset.php 84 bytes
+Entrypoint admin/subscription-bundle 148 KiB = admin/subscription-bundle.css 35.1 KiB admin/subscription-bundle.js 78.1 KiB admin/subscription-bundle-rtl.css 35.1 KiB admin/subscription-bundle.asset.php 156 bytes
+Entrypoint subscription-bundle-frontend 9.61 KiB = subscription-bundle-frontend.css 4.76 KiB subscription-bundle-frontend.js 0 bytes subscription-bundle-frontend-rtl.css 4.76 KiB subscription-bundle-frontend.asset.php 84 bytes
+Entrypoint admin/retention-analytics [big] 528 KiB = admin/retention-analytics.css 31.4 KiB admin/retention-analytics.js 465 KiB admin/retention-analytics-rtl.css 31.4 KiB admin/retention-analytics.asset.php 156 bytes
+Entrypoint admin/refund-analytics [big] 567 KiB = admin/refund-analytics.css 51 KiB admin/refund-analytics.js 465 KiB admin/refund-analytics-rtl.css 51 KiB admin/refund-analytics.asset.php 156 bytes
+Entrypoint profile-fields 16 KiB = profile-fields.css 4.29 KiB profile-fields.js 7.31 KiB profile-fields-rtl.css 4.29 KiB profile-fields.asset.php 93 bytes
+chunk (runtime: admin/ai-insights) admin/ai-insights.css, admin/ai-insights.js, admin/ai-insights-rtl.css, admin/ai-insights.asset.php (admin/ai-insights) 1.49 MiB (javascript) 20.3 KiB (css/mini-extract) 937 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/analytics-customers) admin/analytics-customers.js, admin/analytics-customers.asset.php (admin/analytics-customers) 3.78 KiB [entry] [rendered]
+chunk (runtime: admin/analytics-order-list) admin/analytics-order-list.css, admin/analytics-order-list.js, admin/analytics-order-list-rtl.css, admin/analytics-order-list.asset.php (admin/analytics-order-list) 1.9 KiB (javascript) 4.84 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/analytics-orders) admin/analytics-orders.js, admin/analytics-orders.asset.php (admin/analytics-orders) 17.3 KiB (javascript) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/analytics-overview) admin/analytics-overview.css, admin/analytics-overview.js, admin/analytics-overview-rtl.css, admin/analytics-overview.asset.php (admin/analytics-overview) 42 KiB (javascript) 5.12 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/analytics-products-variations) admin/analytics-products-variations.js, admin/analytics-products-variations.asset.php (admin/analytics-products-variations) 1.37 KiB [entry] [rendered]
+chunk (runtime: admin/analytics-revenue) admin/analytics-revenue.js, admin/analytics-revenue.asset.php (admin/analytics-revenue) 11 KiB [entry] [rendered]
+chunk (runtime: admin/checkout-builder) admin/checkout-builder.css, admin/checkout-builder.js, admin/checkout-builder-rtl.css, admin/checkout-builder.asset.php (admin/checkout-builder) 295 bytes (javascript) 30.9 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/feature-manager) admin/feature-manager.css, admin/feature-manager.js, admin/feature-manager-rtl.css, admin/feature-manager.asset.php (admin/feature-manager) 98.7 KiB (javascript) 21 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/fixed-period-membership) admin/fixed-period-membership.css, admin/fixed-period-membership.js, admin/fixed-period-membership-rtl.css, admin/fixed-period-membership.asset.php (admin/fixed-period-membership) 11.6 KiB (javascript) 356 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/flexible-renewal-sync) admin/flexible-renewal-sync.css, admin/flexible-renewal-sync.js, admin/flexible-renewal-sync-rtl.css, admin/flexible-renewal-sync.asset.php (admin/flexible-renewal-sync) 18.1 KiB (javascript) 5.13 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/flexible-subscription) admin/flexible-subscription.css, admin/flexible-subscription.js, admin/flexible-subscription-rtl.css, admin/flexible-subscription.asset.php (admin/flexible-subscription) 9.21 KiB (javascript) 1.72 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/refund-analytics) admin/refund-analytics.css, admin/refund-analytics.js, admin/refund-analytics-rtl.css, admin/refund-analytics.asset.php (admin/refund-analytics) 1.47 MiB (javascript) 51 KiB (css/mini-extract) 937 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/retention-analytics) admin/retention-analytics.css, admin/retention-analytics.js, admin/retention-analytics-rtl.css, admin/retention-analytics.asset.php (admin/retention-analytics) 1.47 MiB (javascript) 31.4 KiB (css/mini-extract) 937 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/subscription-bundle) admin/subscription-bundle.css, admin/subscription-bundle.js, admin/subscription-bundle-rtl.css, admin/subscription-bundle.asset.php (admin/subscription-bundle) 190 KiB (javascript) 35.1 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/tiered-pricing) admin/tiered-pricing.css, admin/tiered-pricing.js, admin/tiered-pricing-rtl.css, admin/tiered-pricing.asset.php (admin/tiered-pricing) 245 KiB (javascript) 50.9 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: checkout-builder-frontend) checkout-builder-frontend.css, checkout-builder-frontend.js, checkout-builder-frontend-rtl.css, checkout-builder-frontend.asset.php (checkout-builder-frontend) 80.9 KiB (javascript) 20.1 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: customer-portal-pro) customer-portal-pro.css, customer-portal-pro.js, customer-portal-pro-rtl.css, customer-portal-pro.asset.php (customer-portal-pro) 25.7 KiB (javascript) 4.23 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: early-renew-portal) early-renew-portal.css, early-renew-portal.js, early-renew-portal-rtl.css, early-renew-portal.asset.php (early-renew-portal) 25.5 KiB (javascript) 2.97 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: feature-manager-frontend) feature-manager-frontend.css, feature-manager-frontend.js, feature-manager-frontend-rtl.css, feature-manager-frontend.asset.php (feature-manager-frontend) 1.26 KiB (javascript) 750 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: fixed-period-membership) fixed-period-membership.css, fixed-period-membership.js, fixed-period-membership-rtl.css, fixed-period-membership.asset.php (fixed-period-membership) 1.68 KiB (javascript) 96 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: flexible-subscription) flexible-subscription.css, flexible-subscription.js, flexible-subscription-rtl.css, flexible-subscription.asset.php (flexible-subscription) 10.5 KiB (javascript) 3.21 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: profile-fields) profile-fields.css, profile-fields.js, profile-fields-rtl.css, profile-fields.asset.php (profile-fields) 22.6 KiB (javascript) 4.29 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: subscription-bundle-frontend) subscription-bundle-frontend.css, subscription-bundle-frontend.js, subscription-bundle-frontend-rtl.css, subscription-bundle-frontend.asset.php (subscription-bundle-frontend) 549 bytes (javascript) 4.76 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: tiered-pricing-frontend) tiered-pricing-frontend.css, tiered-pricing-frontend.js, tiered-pricing-frontend-rtl.css, tiered-pricing-frontend.asset.php (tiered-pricing-frontend) 3.5 KiB (javascript) 5.44 KiB (css/mini-extract) [entry] [rendered]
+orphan modules 5.57 MiB (javascript) 26.5 KiB (runtime) [orphan] 4156 modules
+runtime modules 5.33 KiB 24 modules
+built modules 285 KiB (css/mini-extract) 5.09 MiB (javascript) [built]
+  modules by path ./src/resources/ 274 KiB (css/mini-extract) 5.02 MiB (javascript) 50 modules
+  modules by path ./node_modules/ 72 KiB
+    modules by path ./node_modules/use-sync-external-store/ 7.84 KiB 6 modules
+    modules by path ./node_modules/react-is/ 2.48 KiB 2 modules
+    + 3 modules
+  modules by path ../arraysubs/ 11 KiB (css/mini-extract) 619 bytes (javascript)
+    modules by path ../arraysubs/src/resources/components/ 5.07 KiB 3 modules
+    ../arraysubs/node_modules/react-dom/client.js 619 bytes [built] [code generated]
+    css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!../arraysubs/src/resources/libs/translate-field/translate-field.scss 5.89 KiB [built] [code generated]
+  external "React" 42 bytes [built] [code generated]
+  external "ReactDOM" 42 bytes [built] [code generated]
+  
+2026-12-14 17:58:23: webpack 5.105.2 compiled successfully in 9346 ms (185c9b2404b167c7db2d)
+
+> arraysubspro@1.3.3 make-pot
+> node ../arraysubs/workflow-scripts/make-pot.js
+
+Plugin file detected.
+Warning: The string "Product #%d" has 3 different translator comments. (src/Features/Analytics/REST/OverviewController.php:459)
+translators: %d: product ID
+translators: %d: product ID.
+translators: %d: product id.
+Warning: The string "%s is a required field." has 2 different translator comments. (src/Features/CheckoutBuilder/Services/AdminSubscriptionFields.php:260)
+translators: %s: checkout field label.
+translators: %s: required checkout field label.
+Warning: The string "Select %s" has 2 different translator comments. (src/Features/CheckoutBuilder/Services/FieldRenderer.php:507)
+translators: %s: checkout field label
+translators: %s: field label.
+Warning: The string "Enrollment closes: %s" has 2 different translator comments. (src/Features/FixedPeriodMembership/Services/Hooks.php:1177)
+translators: %s: enrollment close date
+translators: %s: enrollment end/close date
+Warning: The string "%s is required." has 2 different translator comments. (src/Features/ProfileFields/Services/AccountFields.php:280)
+translators: %s: field label
+translators: %s: field name
+Warning: The string "%s%% off" has 2 different translator comments. (src/Features/TieredPricing/Services/Storefront.php:218)
+translators: %s: percentage discount.
+translators: %s: discount percentage.
+Warning: The string "%s off" has 2 different translator comments. (src/Features/TieredPricing/Services/Storefront.php:222)
+translators: %s: formatted fixed discount.
+translators: %s: formatted discount amount.
+Warning: The string "Day %d" has 2 different translator comments. (src/resources/components/subscription-bundle/SyncRenewalsBuilder.jsx:243)
+translators: %d: day of the billing cycle.
+translators: %d: last day of the billing cycle.
+Warning: The string "Remove %s" has 2 different translator comments. (src/resources/pages/RefundAnalytics/components/RefundFilters.jsx:407)
+translators: %s: product name.
+translators: %s: selected product name.
+Success: POT file successfully generated.
+Mapped 63 JavaScript sources to stable catalog aliases; dropped 112 references to JavaScript outside the compiled assets and 70 messages found only there.
+
+> arraysubspro@1.3.3 i18n:update
+> node ../arraysubs/workflow-scripts/i18n-update.js
+
+No arraysubspro-<locale>.po catalogs in languages; nothing to update.

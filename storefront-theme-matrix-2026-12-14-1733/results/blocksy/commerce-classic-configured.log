@@ -1,0 +1,7 @@
+locator.click: Error: strict mode violation: locator('table.woocommerce-cart-form__contents tr.cart_item').last().locator('a.remove') resolved to 2 elements:
+    1) <a role="button" class="remove" rel="nofollow" data-product_sku="" data-product_id="31442" aria-label="Remove Demo · Balancing Toner from cart" href="http://localhost:10013/storefront-theme-qa-1733/?remove_item=432267328656d29d7ca6f72297aebb9d&_wpnonce=[redacted]">…</a> aka getByRole('button', { name: 'Remove Demo · Balancing Toner' })
+    2) <a class="remove" rel="nofollow" data-product_sku="" data-product_id="31442" aria-label="Remove Demo · Balancing Toner from cart" href="http://localhost:10013/storefront-theme-qa-1733/?remove_item=432267328656d29d7ca6f72297aebb9d&_wpnonce=[redacted]">…</a> aka getByLabel('Remove Demo · Balancing Toner').nth(1)
+
+Call log:
+[2m  - waiting for locator('table.woocommerce-cart-form__contents tr.cart_item').last().locator('a.remove')[22m
+

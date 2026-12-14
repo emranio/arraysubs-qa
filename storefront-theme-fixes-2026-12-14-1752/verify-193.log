@@ -1,0 +1,8 @@
+Warning: The 'Blocksy' theme is already active.
+blocksy 1440 classic-title-quantity-1440 [{"count":"2","visible":false},{"count":"1","visible":false},{"count":"3","visible":false}]
+blocksy 390 classic-title-quantity-390 [{"count":"2","visible":true},{"count":"1","visible":true},{"count":"3","visible":true}]
+blocksy 320 classic-title-quantity-320 [{"count":"2","visible":true},{"count":"1","visible":true},{"count":"3","visible":true}]
+Success: Switched to 'Astra' theme.
+astra 1440 classic-title-quantity-1440 [{"count":"2","visible":false},{"count":"1","visible":false},{"count":"3","visible":false}]
+astra 390 classic-title-quantity-390 [{"count":"2","visible":true},{"count":"1","visible":true},{"count":"3","visible":true}]
+astra 320 classic-title-quantity-320 [{"count":"2","visible":true},{"count":"1","visible":true},{"count":"3","visible":true}]

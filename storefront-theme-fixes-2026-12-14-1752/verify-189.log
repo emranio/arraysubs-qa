@@ -1,0 +1,14 @@
+Warning: The 'OceanWP' theme is already active.
+oceanwp 1440 orders-1440 {"page":1440,"table":{"bounds":[319.921875,286.796875,633.078125,606.34375],"totalWidth":631},"action":{"x":850.390625,"y":347.546875,"width":72.671875,"height":32.203125}}
+oceanwp 1440 downloads-1440 {"page":1440,"table":{"bounds":[319.921875,286.796875,633.078125,211.28125],"totalWidth":631},"action":{"x":761.953125,"y":347.546875,"width":178.859375,"height":63.59375}}
+oceanwp 1440 related-orders-1440 {"page":1440,"table":{"bounds":[319.921875,1204.1875,633.078125,104.1875],"totalWidth":633},"action":{"x":845.359375,"y":1262.375,"width":45.09375,"height":34}}
+oceanwp 390 orders-390 {"page":390,"table":{"bounds":[19.5,914.671875,351,2789.65625],"totalWidth":349},"action":{"x":287.75,"y":1150.046875,"width":72.671875,"height":32.203125}}
+oceanwp 390 downloads-390 {"page":390,"table":{"bounds":[19.5,914.671875,351,526.078125],"totalWidth":349},"action":{"x":165.84375,"y":1097.734375,"width":197.40625,"height":63.59375}}
+oceanwp 390 related-orders-390 {"page":390,"table":{"bounds":[19.5,1958.9375,351,241.75],"totalWidth":349},"action":{"x":318.15625,"y":2154.6875,"width":45.09375,"height":34}}
+Success: Switched to 'Astra' theme.
+astra 1440 orders-1440 {"page":1440,"table":{"bounds":[504,955.390625,816,783.765625],"totalWidth":814},"action":{"x":1164.171875,"y":1012.359375,"width":95.984375,"height":46}}
+astra 1440 downloads-1440 {"page":1440,"table":{"bounds":[504,955.390625,816,247.90625],"totalWidth":814},"action":{"x":1061.515625,"y":1047.734375,"width":240.484375,"height":62}}
+astra 1440 related-orders-1440 {"page":1440,"table":{"bounds":[504,2269.53125,816,130.390625],"totalWidth":816},"action":{"x":1203.21875,"y":2347.921875,"width":55.953125,"height":34}}
+astra 390 orders-390 {"page":390,"table":{"bounds":[20,540.65625,350,2456.0625],"totalWidth":348},"action":{"x":277.71875,"y":736.15625,"width":81.15625,"height":38.59375}}
+astra 390 downloads-390 {"page":390,"table":{"bounds":[20,540.65625,350,495.296875],"totalWidth":348},"action":{"x":168.171875,"y":716.03125,"width":190.703125,"height":53.1875}}
+astra 390 related-orders-390 {"page":390,"table":{"bounds":[20,2030.328125,350,287.09375],"totalWidth":348},"action":{"x":305.265625,"y":2266.84375,"width":53.609375,"height":34}}

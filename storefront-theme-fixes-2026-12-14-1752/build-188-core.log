@@ -1,0 +1,343 @@
+
+> arraysubs@2.1.4 build
+> NODE_ENV=production wp-scripts build && npm run make-pot
+
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+assets by status 2.66 MiB [cached] 132 assets
+assets by status 2.47 MiB [compared for emit]
+  assets by path *.css 544 KiB 65 assets
+  assets by path admin/ 1.63 MiB 46 assets
+  assets by path *.js 82.7 KiB 17 assets
+  assets by path *.php 1.42 KiB 17 assets
+  assets by path gutenberg/ 150 KiB
+    assets by path gutenberg/*.css 40.1 KiB 2 assets
+    + 2 assets
+  assets by path Features/GutenbergIntegration/block/ 3.71 KiB
+    asset Features/GutenbergIntegration/block/block.json 2.38 KiB [compared for emit] [from: src/Features/GutenbergIntegration/block/block.json] [copied]
+    asset Features/GutenbergIntegration/block/render.php 1.32 KiB [compared for emit] [from: src/Features/GutenbergIntegration/block/render.php] [copied]
+  asset i18n-manifest.json 70.9 KiB [compared for emit]
+asset subscription-box-frontend-rtl.css 14.9 KiB [emitted] (name: subscription-box-frontend)
+asset subscription-box-frontend.css 14.9 KiB [emitted] (name: subscription-box-frontend)
+Entrypoint admin/mainadmin [big] 988 KiB = admin/mainadmin.css 421 KiB admin/mainadmin.js 145 KiB admin/mainadmin-rtl.css 421 KiB admin/mainadmin.asset.php 170 bytes
+Entrypoint admin/offboarding 43.3 KiB = admin/offboarding.css 13.6 KiB admin/offboarding.js 16 KiB admin/offboarding-rtl.css 13.6 KiB admin/offboarding.asset.php 150 bytes
+Entrypoint admin/customer-member-links 2.22 KiB = admin/customer-member-links.js 2.09 KiB admin/customer-member-links.asset.php 135 bytes
+Entrypoint admin/user-profile-member-button 1.16 KiB = admin/user-profile-member-button.js 1.06 KiB admin/user-profile-member-button.asset.php 109 bytes
+Entrypoint admin/product-edit-page 57.8 KiB = admin/product-edit-page.css 20.7 KiB admin/product-edit-page.js 16.3 KiB admin/product-edit-page-rtl.css 20.7 KiB admin/product-edit-page.asset.php 113 bytes
+Entrypoint admin/email-placeholders 4.75 KiB = admin/email-placeholders.js 4.66 KiB admin/email-placeholders.asset.php 93 bytes
+Entrypoint customer-portal 154 KiB = customer-portal.css 53.4 KiB customer-portal.js 47.5 KiB customer-portal-rtl.css 53.4 KiB customer-portal.asset.php 93 bytes
+Entrypoint automatic-payments-portal 10.6 KiB = automatic-payments-portal.css 1.67 KiB automatic-payments-portal.js 7.22 KiB automatic-payments-portal-rtl.css 1.67 KiB automatic-payments-portal.asset.php 93 bytes
+Entrypoint admin/stripe-settings 7.84 KiB = admin/stripe-settings.css 2.44 KiB admin/stripe-settings.js 2.87 KiB admin/stripe-settings-rtl.css 2.44 KiB admin/stripe-settings.asset.php 93 bytes
+Entrypoint paddle-checkout 6.09 KiB = paddle-checkout.js 6.01 KiB paddle-checkout.asset.php 84 bytes
+Entrypoint paddle-checkout-blocks 2.15 KiB = paddle-checkout-blocks.js 2.06 KiB paddle-checkout-blocks.asset.php 84 bytes
+Entrypoint paypal-checkout-blocks 830 bytes = paypal-checkout-blocks.js 746 bytes paypal-checkout-blocks.asset.php 84 bytes
+Entrypoint members-access-denied 3.48 KiB = members-access-denied.css 1.7 KiB members-access-denied.js 0 bytes members-access-denied-rtl.css 1.7 KiB members-access-denied.asset.php 84 bytes
+Entrypoint member-discount 1.32 KiB = member-discount.css 636 bytes member-discount.js 0 bytes member-discount-rtl.css 636 bytes member-discount.asset.php 84 bytes
+Entrypoint ecommerce-restriction 1.04 KiB = ecommerce-restriction.css 489 bytes ecommerce-restriction.js 0 bytes ecommerce-restriction-rtl.css 489 bytes ecommerce-restriction.asset.php 84 bytes
+Entrypoint comment-restriction 965 bytes = comment-restriction.css 440 bytes comment-restriction.js 0 bytes comment-restriction-rtl.css 441 bytes comment-restriction.asset.php 84 bytes
+Entrypoint purchase-limit 358 bytes = purchase-limit.css 137 bytes purchase-limit.js 0 bytes purchase-limit-rtl.css 137 bytes purchase-limit.asset.php 84 bytes
+Entrypoint subscription-variable-product 1.59 KiB = subscription-variable-product.js 1.51 KiB subscription-variable-product.asset.php 84 bytes
+Entrypoint store-api-cart-subscription 22.9 KiB = store-api-cart-subscription.css 10.8 KiB store-api-cart-subscription.js 1.27 KiB store-api-cart-subscription-rtl.css 10.8 KiB store-api-cart-subscription.asset.php 84 bytes
+Entrypoint cart-line-layout 18.2 KiB = cart-line-layout.css 8.47 KiB cart-line-layout.js 1.19 KiB cart-line-layout-rtl.css 8.47 KiB cart-line-layout.asset.php 84 bytes
+Entrypoint checkout-session-guard 1.49 KiB = checkout-session-guard.js 1.41 KiB checkout-session-guard.asset.php 84 bytes
+Entrypoint admin/subscription-box 192 KiB = admin/subscription-box.css 45.7 KiB admin/subscription-box.js 100 KiB admin/subscription-box-rtl.css 45.7 KiB admin/subscription-box.asset.php 156 bytes
+Entrypoint subscription-box-frontend 43.7 KiB = subscription-box-frontend.css 14.9 KiB subscription-box-frontend.js 13.8 KiB subscription-box-frontend-rtl.css 14.9 KiB subscription-box-frontend.asset.php 93 bytes
+Entrypoint admin/coupon-edit-page 767 bytes = admin/coupon-edit-page.js 683 bytes admin/coupon-edit-page.asset.php 84 bytes
+Entrypoint admin/login-as-user-admin 2.3 KiB = admin/login-as-user-admin.css 1.11 KiB admin/login-as-user-admin.js 0 bytes admin/login-as-user-admin-rtl.css 1.11 KiB admin/login-as-user-admin.asset.php 84 bytes
+Entrypoint admin/login-as-user-profile-btn 1.61 KiB = admin/login-as-user-profile-btn.js 1.5 KiB admin/login-as-user-profile-btn.asset.php 109 bytes
+Entrypoint login-as-user-frontend 4.26 KiB = login-as-user-frontend.css 2.09 KiB login-as-user-frontend.js 0 bytes login-as-user-frontend-rtl.css 2.09 KiB login-as-user-frontend.asset.php 84 bytes
+Entrypoint boot 2.79 KiB = boot.css 1.33 KiB boot.js 58 bytes boot-rtl.css 1.33 KiB boot.asset.php 84 bytes
+Entrypoint admin/elementor-translate 51 KiB = admin/elementor-translate.css 17.4 KiB admin/elementor-translate.js 16.1 KiB admin/elementor-translate-rtl.css 17.4 KiB admin/elementor-translate.asset.php 136 bytes
+Entrypoint admin/post-restriction-gutenberg 160 KiB = admin/post-restriction-gutenberg.css 21.7 KiB admin/post-restriction-gutenberg.js 116 KiB admin/post-restriction-gutenberg-rtl.css 21.7 KiB admin/post-restriction-gutenberg.asset.php 247 bytes
+Entrypoint admin/post-restriction-classic 160 KiB = admin/post-restriction-classic.css 21.7 KiB admin/post-restriction-classic.js 116 KiB admin/post-restriction-classic-rtl.css 21.7 KiB admin/post-restriction-classic.asset.php 193 bytes
+Entrypoint gutenberg/content-restricted 150 KiB = gutenberg/content-restricted.css 20.1 KiB gutenberg/content-restricted.js 110 KiB gutenberg/content-restricted-rtl.css 20.1 KiB gutenberg/content-restricted.asset.php 237 bytes
+chunk (runtime: admin/coupon-edit-page) admin/coupon-edit-page.js, admin/coupon-edit-page.asset.php (admin/coupon-edit-page) 1.56 KiB [entry] [rendered]
+chunk (runtime: admin/customer-member-links) admin/customer-member-links.js, admin/customer-member-links.asset.php (admin/customer-member-links) 3.78 KiB (javascript) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/elementor-translate) admin/elementor-translate.css, admin/elementor-translate.js, admin/elementor-translate-rtl.css, admin/elementor-translate.asset.php (admin/elementor-translate) 59.5 KiB (javascript) 17.4 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/email-placeholders) admin/email-placeholders.js, admin/email-placeholders.asset.php (admin/email-placeholders) 7.51 KiB [entry] [rendered]
+chunk (runtime: admin/login-as-user-admin) admin/login-as-user-admin.css, admin/login-as-user-admin.js, admin/login-as-user-admin-rtl.css, admin/login-as-user-admin.asset.php (admin/login-as-user-admin) 156 bytes (javascript) 1.11 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/login-as-user-profile-btn) admin/login-as-user-profile-btn.js, admin/login-as-user-profile-btn.asset.php (admin/login-as-user-profile-btn) 2.49 KiB (javascript) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/mainadmin) admin/mainadmin.css, admin/mainadmin.js, admin/mainadmin-rtl.css, admin/mainadmin.asset.php (admin/mainadmin) 470 KiB (javascript) 421 KiB (css/mini-extract) 35 KiB (runtime) (prefetch: {vendors/lucide-react} {vendors/rc-field-form} {vendors/rc-component} {vendors/babel} {vendors/dnd-kit} {vendors/recharts} {vendors/reduxjs} {vendors/decimal.js-light} {vendors/es-toolkit} {vendors/immer} {vendors/react-redux} {vendors/d3-scale} {vendors/d3-shape} {vendors/reselect} {default-src_resources_libs_confirm-dialog_SpinnerButton_jsx-src_resources_libs_toast_index_js-47373a} {default-src_resources_libs_translate-field_index_jsx-node_modules_rc-util_es_Children_toArray-4c76cb} {default-src_resources_libs_form-builder_Form_jsx-src_resources_libs_form-builder_index_js} {default-src_resources_pages_Overview_chartTheme_js-node_modules_react-is_index_js-node_module-09e8ff} {src_resources_pages_MembersAccess_ManageMembers_jsx-src_resources_components_billing-group_sc-ffa22f} {default-src_resources_libs_locale_js-src_resources_libs_modal_useModal_js-src_resources_pages-af0148} {src_resources_pages_Overview_index_jsx-src_resources_components_billing-group_scss-src_resour-7d76fa} {default-src_resources_libs_toast_index_jsx-src_resources_pages_Webhooks_DeliveryDetailModal_jsx} {src_resources_pages_Audits_WebhookAudit_index_jsx-src_resources_libs_skeleton_skeleton_scss-n-fee0d0} {default-src_resources_components_RestrictionRuleBuilder_index_jsx-src_resources_components_Se-d3ddd2} {src_resources_pages_MembersAccess_LoginLimitRulesTab_jsx-src_resources_components_billing-gro-e34d40} {default-src_resources_libs_confirm-dialog_index_jsx-src_resources_libs_money_js-src_resources-d3985b} {src_resources_pages_SubscriptionEdit_jsx-src_resources_components_billing-group_scss-src_reso-881b88} {default-src_resources_components_ContentGate_RuleMessageField_jsx-src_resources_pages_Members-b39182} {src_resources_pages_MembersAccess_CommentRulesTab_jsx-src_resources_components_ContentGate_de-6651ba} {src_resources_pages_MembersAccess_CptRulesTab_jsx-src_resources_components_ContentGate_defaul-4bbcac} {src_resources_pages_MembersAccess_EcommerceRulesTab_jsx-src_resources_components_ContentGate_-61fb66} {src_resources_pages_MembersAccess_PurchaseLimitRulesTab_jsx-src_resources_components_ContentG-af161d} {src_resources_pages_MembersAccess_UrlRulesTab_jsx-src_resources_components_ContentGate_defaul-2e299f} {src_resources_pages_SubscriptionDetail_jsx-src_resources_components_billing-group_scss-src_re-a2ccfd} {src_resources_pages_Integrations_jsx-src_resources_pages_Integrations_logos_academy-lms_png-s-ec01c8} {src_resources_pages_SubscriptionForm_jsx-src_resources_components_billing-group_scss-src_reso-e6bd78} {src_resources_pages_CancellationFlow_index_jsx-src_resources_components_billing-group_scss-sr-78beaf} {src_resources_pages_Settings_GeneralSettings_jsx-src_resources_components_billing-group_scss--50d618} {src_resources_pages_Audits_LoggingSettings_jsx-src_resources_components_billing-group_scss-sr-778fac} {src_resources_pages_RenewalFlow_index_jsx-src_resources_components_billing-group_scss-src_res-b7a9e1} {src_resources_pages_Settings_FeatureManagerSettings_jsx-src_resources_components_billing-grou-61af86} {src_resources_pages_Settings_PlanSwitchingSettings_jsx-src_resources_components_billing-group-5b72c6} {src_resources_pages_Settings_RefundsSettings_jsx-src_resources_components_billing-group_scss--e9abc0} {src_resources_pages_Settings_SkipPauseSettings_jsx-src_resources_components_billing-group_scs-c46b5e} {src_resources_pages_Settings_ToolkitSettings_jsx-src_resources_components_billing-group_scss--b368a4} {src_resources_pages_StoreCredit_StoreCreditSettings_jsx-src_resources_components_billing-grou-0cc63a} {src_resources_pages_MembersAccess_DownloadsRulesTab_jsx-src_resources_libs_translate-field_tr-3af560} {src_resources_pages_CheckoutBuilder_index_jsx-src_resources_components_billing-group_scss-src-6770d6} {src_resources_pages_ProfileBuilder_MyAccountEditor_jsx-src_resources_libs_translate-field_tra-2ff95f} {src_resources_pages_Settings_ProfileFieldsSettings_jsx-src_resources_libs_translate-field_tra-d5ca9f} {src_resources_pages_MembersAccess_RoleMappingRulesTab_jsx-node_modules_rc-util_es_Children_to-a4eed0} {src_resources_pages_MembersAccess_DiscountRulesTab_jsx-node_modules_rc-util_es_Children_toArr-bf6623} {src_resources_pages_MemberStyling_index_jsx-node_modules_rc-util_es_Children_toArray_js-node_-a752d2} {src_resources_pages_ContentGate_jsx-src_resources_images_elementor-content-restriction_webp-s-f645e2} {src_resources_pages_Modules_index_jsx-node_modules_rc-util_es_Children_toArray_js-node_module-e4cd69} {src_resources_pages_EasySetup_index_jsx-src_resources_components_billing-group_scss-src_resou-ff2ef5} {default-src_resources_components_ProOfferHeaderCard_jsx-src_resources_libs_confirm-dialog_Spi-7c885d} {src_resources_pages_SubscriptionPlans_index_jsx} {src_resources_pages_SubscriptionsList_jsx} {src_resources_pages_Webhooks_index_jsx-src_resources_libs_skeleton_skeleton_scss} {default-src_resources_components_ContentGate_ContentGateGuide_jsx-src_resources_images_elemen-441185} {src_resources_pages_Shortcodes_ForDevelopersPage_jsx-src_resources_components_ContentGate_def-f43c43} {src_resources_pages_Shortcodes_jsx-src_resources_components_ContentGate_default-message-help_scss} {src_resources_pages_Audits_PortalActionFailures_jsx} {src_resources_pages_Audits_RenewalFailures_jsx} {src_resources_pages_MembersAccess_AccessRuleConflicts_jsx} {src_resources_pages_Audits_ActivityAudits_jsx} {src_resources_pages_Help_jsx} {src_resources_pages_Audits_ScheduledJobLogs_jsx} {src_resources_pages_Settings_GatewayHealthDashboard_jsx} {src_resources_pages_StoreCredit_StoreCreditManagement_jsx} {src_resources_pages_License_jsx} {src_resources_pages_Webhooks_HowToPage_jsx} {src_resources_pages_StoreCredit_CreditHistory_jsx} {src_resources_pages_Settings_EmailSettings_jsx} {src_resources_pages_MembersAccess_index_jsx} {src_resources_pages_SubscriptionFeatureLog_jsx}) [entry] [rendered]
+chunk (runtime: admin/offboarding) admin/offboarding.css, admin/offboarding.js, admin/offboarding-rtl.css, admin/offboarding.asset.php (admin/offboarding) 34.5 KiB (javascript) 13.6 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/post-restriction-classic) admin/post-restriction-classic.css, admin/post-restriction-classic.js, admin/post-restriction-classic-rtl.css, admin/post-restriction-classic.asset.php (admin/post-restriction-classic) 302 KiB (javascript) 21.7 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/post-restriction-gutenberg) admin/post-restriction-gutenberg.css, admin/post-restriction-gutenberg.js, admin/post-restriction-gutenberg-rtl.css, admin/post-restriction-gutenberg.asset.php (admin/post-restriction-gutenberg) 302 KiB (javascript) 21.7 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/product-edit-page) admin/product-edit-page.css, admin/product-edit-page.js, admin/product-edit-page-rtl.css, admin/product-edit-page.asset.php (admin/product-edit-page) 34.8 KiB (javascript) 20.7 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/stripe-settings) admin/stripe-settings.css, admin/stripe-settings.js, admin/stripe-settings-rtl.css, admin/stripe-settings.asset.php (admin/stripe-settings) 5.87 KiB (javascript) 2.44 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/subscription-box) admin/subscription-box.css, admin/subscription-box.js, admin/subscription-box-rtl.css, admin/subscription-box.asset.php (admin/subscription-box) 221 KiB (javascript) 45.7 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: admin/user-profile-member-button) admin/user-profile-member-button.js, admin/user-profile-member-button.asset.php (admin/user-profile-member-button) 1.58 KiB (javascript) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: automatic-payments-portal) automatic-payments-portal.css, automatic-payments-portal.js, automatic-payments-portal-rtl.css, automatic-payments-portal.asset.php (automatic-payments-portal) 25.1 KiB (javascript) 1.67 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: boot) boot.css, boot.js, boot-rtl.css, boot.asset.php (boot) 138 bytes (javascript) 1.32 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: cart-line-layout) cart-line-layout.css, cart-line-layout.js, cart-line-layout-rtl.css, cart-line-layout.asset.php (cart-line-layout) 2.26 KiB (javascript) 8.47 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: checkout-session-guard) checkout-session-guard.js, checkout-session-guard.asset.php (checkout-session-guard) 2.77 KiB [entry] [rendered]
+chunk (runtime: comment-restriction) comment-restriction.css, comment-restriction.js, comment-restriction-rtl.css, comment-restriction.asset.php (comment-restriction) 373 bytes (javascript) 439 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: customer-portal) customer-portal.css, customer-portal.js, customer-portal-rtl.css, customer-portal.asset.php (customer-portal) 86.3 KiB (javascript) 53.4 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/mainadmin) default-src_resources_components_ContentGate_ContentGateGuide_jsx-src_resources_images_elemen-441185.ba58ba7e.chunk.js (id hint: default) 30.1 KiB (javascript) 259 KiB (asset) [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_components_ContentGate_RuleMessageField_jsx-src_resources_pages_Members-b39182.aa1a563b.chunk.js (id hint: default) 21.5 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_components_ProOfferHeaderCard_jsx-src_resources_libs_confirm-dialog_Spi-7c885d-rtl.css, default-src_resources_components_ProOfferHeaderCard_jsx-src_resources_libs_confirm-dialog_Spi-7c885d.1942197a.chunk.css, default-src_resources_components_ProOfferHeaderCard_jsx-src_resources_libs_confirm-dialog_Spi-7c885d.71a55db9.chunk.js (id hint: default) 82.7 KiB (javascript) 20 KiB (css/mini-extract) [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_components_RestrictionRuleBuilder_index_jsx-src_resources_components_Se-d3ddd2-rtl.css, default-src_resources_components_RestrictionRuleBuilder_index_jsx-src_resources_components_Se-d3ddd2.199de2ae.chunk.css, default-src_resources_components_RestrictionRuleBuilder_index_jsx-src_resources_components_Se-d3ddd2.7510c8e8.chunk.js (id hint: default) 120 KiB (javascript) 41.9 KiB (css/mini-extract) [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_confirm-dialog_SpinnerButton_jsx-src_resources_libs_toast_index_js-47373a.d297fa59.chunk.js (id hint: default) 23.3 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_confirm-dialog_index_jsx-src_resources_libs_money_js-src_resources-d3985b.de84ab8a.chunk.js (id hint: default) 34.2 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_form-builder_Form_jsx-src_resources_libs_form-builder_index_js.f6696cdb.chunk.js (id hint: default) 114 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_locale_js-src_resources_libs_modal_useModal_js-src_resources_pages-af0148.df13d16c.chunk.js (id hint: default) 164 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_toast_index_jsx-src_resources_pages_Webhooks_DeliveryDetailModal_jsx.52d210a2.chunk.js (id hint: default) 47.6 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_libs_translate-field_index_jsx-node_modules_rc-util_es_Children_toArray-4c76cb.3c54e830.chunk.js (id hint: default) 37.6 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: admin/mainadmin) default-src_resources_pages_Overview_chartTheme_js-node_modules_react-is_index_js-node_module-09e8ff.c71c56b4.chunk.js (id hint: default) 108 KiB [rendered] split chunk (cache group: default)
+chunk (runtime: ecommerce-restriction) ecommerce-restriction.css, ecommerce-restriction.js, ecommerce-restriction-rtl.css, ecommerce-restriction.asset.php (ecommerce-restriction) 369 bytes (javascript) 488 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: gutenberg/content-restricted) gutenberg/content-restricted.css, gutenberg/content-restricted.js, gutenberg/content-restricted-rtl.css, gutenberg/content-restricted.asset.php (gutenberg/content-restricted) 292 KiB (javascript) 20 KiB (css/mini-extract) 663 bytes (runtime) [entry] [rendered]
+chunk (runtime: login-as-user-frontend) login-as-user-frontend.css, login-as-user-frontend.js, login-as-user-frontend-rtl.css, login-as-user-frontend.asset.php (login-as-user-frontend) 165 bytes (javascript) 2.09 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: member-discount) member-discount.css, member-discount.js, member-discount-rtl.css, member-discount.asset.php (member-discount) 321 bytes (javascript) 635 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: members-access-denied) members-access-denied.css, members-access-denied.js, members-access-denied-rtl.css, members-access-denied.asset.php (members-access-denied) 49 bytes (javascript) 1.7 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: paddle-checkout) paddle-checkout.js, paddle-checkout.asset.php (paddle-checkout) 12.8 KiB [entry] [rendered]
+chunk (runtime: paddle-checkout-blocks) paddle-checkout-blocks.js, paddle-checkout-blocks.asset.php (paddle-checkout-blocks) 4.44 KiB [entry] [rendered]
+chunk (runtime: paypal-checkout-blocks) paypal-checkout-blocks.js, paypal-checkout-blocks.asset.php (paypal-checkout-blocks) 1.84 KiB [entry] [rendered]
+chunk (runtime: purchase-limit) purchase-limit.css, purchase-limit.js, purchase-limit-rtl.css, purchase-limit.asset.php (purchase-limit) 366 bytes (javascript) 136 bytes (css/mini-extract) [entry] [rendered]
+chunk (runtime: admin/mainadmin) src_resources_components_quick-product_QuickProductWizard_jsx-src_resources_components_billin-dd0c1b-rtl.css, src_resources_components_quick-product_QuickProductWizard_jsx-src_resources_components_billin-dd0c1b.e8bd49b3.chunk.css, src_resources_components_quick-product_QuickProductWizard_jsx-src_resources_components_billin-dd0c1b.0cbb46df.chunk.js 215 KiB (javascript) 34.2 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_ActivityAudits_jsx.20b682fd.chunk.js 42.8 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_LoggingSettings_jsx-src_resources_components_billing-group_scss-sr-778fac-rtl.css, src_resources_pages_Audits_LoggingSettings_jsx-src_resources_components_billing-group_scss-sr-778fac.c2183a66.chunk.css, src_resources_pages_Audits_LoggingSettings_jsx-src_resources_components_billing-group_scss-sr-778fac.165036dd.chunk.js 15.3 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_PortalActionFailures_jsx-rtl.css, src_resources_pages_Audits_PortalActionFailures_jsx.2c9c9d69.chunk.css, src_resources_pages_Audits_PortalActionFailures_jsx.f2a18e35.chunk.js 40.2 KiB (javascript) 1.12 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_RenewalFailures_jsx-rtl.css, src_resources_pages_Audits_RenewalFailures_jsx.2c9c9d69.chunk.css, src_resources_pages_Audits_RenewalFailures_jsx.a2ad4bb7.chunk.js 41.7 KiB (javascript) 1.12 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_ScheduledJobLogs_jsx.b81eb9b5.chunk.js 30.2 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Audits_WebhookAudit_index_jsx-src_resources_libs_skeleton_skeleton_scss-n-fee0d0-rtl.css, src_resources_pages_Audits_WebhookAudit_index_jsx-src_resources_libs_skeleton_skeleton_scss-n-fee0d0.1cb3b89f.chunk.css, src_resources_pages_Audits_WebhookAudit_index_jsx-src_resources_libs_skeleton_skeleton_scss-n-fee0d0.e6628aa0.chunk.js 57.4 KiB (javascript) 2.33 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_CancellationFlow_index_jsx-src_resources_components_billing-group_scss-sr-78beaf-rtl.css, src_resources_pages_CancellationFlow_index_jsx-src_resources_components_billing-group_scss-sr-78beaf.01d30910.chunk.css, src_resources_pages_CancellationFlow_index_jsx-src_resources_components_billing-group_scss-sr-78beaf.096c80f4.chunk.js 68.9 KiB (javascript) 20.3 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_CheckoutBuilder_index_jsx-src_resources_components_billing-group_scss-src-6770d6-rtl.css, src_resources_pages_CheckoutBuilder_index_jsx-src_resources_components_billing-group_scss-src-6770d6.f752322d.chunk.css, src_resources_pages_CheckoutBuilder_index_jsx-src_resources_components_billing-group_scss-src-6770d6.53dcc80e.chunk.js 177 KiB (javascript) 9.93 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_ContentGate_jsx-src_resources_images_elementor-content-restriction_webp-s-f645e2-rtl.css, src_resources_pages_ContentGate_jsx-src_resources_images_elementor-content-restriction_webp-s-f645e2.fad16e7b.chunk.css, src_resources_pages_ContentGate_jsx-src_resources_images_elementor-content-restriction_webp-s-f645e2.98f15632.chunk.js 42.3 KiB (javascript) 259 KiB (asset) 6.16 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_EasySetup_index_jsx-src_resources_components_billing-group_scss-src_resou-ff2ef5-rtl.css, src_resources_pages_EasySetup_index_jsx-src_resources_components_billing-group_scss-src_resou-ff2ef5.b8046782.chunk.css, src_resources_pages_EasySetup_index_jsx-src_resources_components_billing-group_scss-src_resou-ff2ef5.e5813ea7.chunk.js 30 KiB (javascript) 6.38 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Help_jsx-rtl.css, src_resources_pages_Help_jsx.eccd32de.chunk.css, src_resources_pages_Help_jsx.1cb23291.chunk.js 32.4 KiB (javascript) 5.73 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Integrations_jsx-src_resources_pages_Integrations_logos_academy-lms_png-s-ec01c8-rtl.css, src_resources_pages_Integrations_jsx-src_resources_pages_Integrations_logos_academy-lms_png-s-ec01c8.e819f65b.chunk.css, src_resources_pages_Integrations_jsx-src_resources_pages_Integrations_logos_academy-lms_png-s-ec01c8.c3289494.chunk.js 34.9 KiB (javascript) 107 KiB (asset) 15.2 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_License_jsx-rtl.css, src_resources_pages_License_jsx.2c9c9d69.chunk.css, src_resources_pages_License_jsx.9d302954.chunk.js 28.1 KiB (javascript) 1.12 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MemberStyling_index_jsx-node_modules_rc-util_es_Children_toArray_js-node_-a752d2.6ada31ed.chunk.js 18.8 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_AccessRuleConflicts_jsx-rtl.css, src_resources_pages_MembersAccess_AccessRuleConflicts_jsx.2c9c9d69.chunk.css, src_resources_pages_MembersAccess_AccessRuleConflicts_jsx.6e38c13a.chunk.js 33.6 KiB (javascript) 1.12 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_CommentRulesTab_jsx-src_resources_components_ContentGate_de-6651ba-rtl.css, src_resources_pages_MembersAccess_CommentRulesTab_jsx-src_resources_components_ContentGate_de-6651ba.569cecdf.chunk.css, src_resources_pages_MembersAccess_CommentRulesTab_jsx-src_resources_components_ContentGate_de-6651ba.66e86263.chunk.js 15.9 KiB (javascript) 6.42 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_CptRulesTab_jsx-src_resources_components_ContentGate_defaul-4bbcac-rtl.css, src_resources_pages_MembersAccess_CptRulesTab_jsx-src_resources_components_ContentGate_defaul-4bbcac.569cecdf.chunk.css, src_resources_pages_MembersAccess_CptRulesTab_jsx-src_resources_components_ContentGate_defaul-4bbcac.91f3bcf9.chunk.js 15.1 KiB (javascript) 6.42 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_DiscountRulesTab_jsx-node_modules_rc-util_es_Children_toArr-bf6623.ddf5575f.chunk.js 28 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_DownloadsRulesTab_jsx-src_resources_libs_translate-field_tr-3af560-rtl.css, src_resources_pages_MembersAccess_DownloadsRulesTab_jsx-src_resources_libs_translate-field_tr-3af560.e288c3f9.chunk.css, src_resources_pages_MembersAccess_DownloadsRulesTab_jsx-src_resources_libs_translate-field_tr-3af560.802bd2df.chunk.js 23.7 KiB (javascript) 11.6 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_EcommerceRulesTab_jsx-src_resources_components_ContentGate_-61fb66-rtl.css, src_resources_pages_MembersAccess_EcommerceRulesTab_jsx-src_resources_components_ContentGate_-61fb66.569cecdf.chunk.css, src_resources_pages_MembersAccess_EcommerceRulesTab_jsx-src_resources_components_ContentGate_-61fb66.b46879de.chunk.js 14.6 KiB (javascript) 6.42 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_LoginLimitRulesTab_jsx-src_resources_components_billing-gro-e34d40-rtl.css, src_resources_pages_MembersAccess_LoginLimitRulesTab_jsx-src_resources_components_billing-gro-e34d40.c2183a66.chunk.css, src_resources_pages_MembersAccess_LoginLimitRulesTab_jsx-src_resources_components_billing-gro-e34d40.22be9f17.chunk.js 12.1 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_ManageMembers_jsx-src_resources_components_billing-group_sc-ffa22f-rtl.css, src_resources_pages_MembersAccess_ManageMembers_jsx-src_resources_components_billing-group_sc-ffa22f.163fad00.chunk.css, src_resources_pages_MembersAccess_ManageMembers_jsx-src_resources_components_billing-group_sc-ffa22f.bc4baad8.chunk.js 79.4 KiB (javascript) 13 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_PurchaseLimitRulesTab_jsx-src_resources_components_ContentG-af161d-rtl.css, src_resources_pages_MembersAccess_PurchaseLimitRulesTab_jsx-src_resources_components_ContentG-af161d.569cecdf.chunk.css, src_resources_pages_MembersAccess_PurchaseLimitRulesTab_jsx-src_resources_components_ContentG-af161d.d28add05.chunk.js 17.2 KiB (javascript) 6.42 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_RoleMappingRulesTab_jsx-node_modules_rc-util_es_Children_to-a4eed0-rtl.css, src_resources_pages_MembersAccess_RoleMappingRulesTab_jsx-node_modules_rc-util_es_Children_to-a4eed0.5769c8c5.chunk.css, src_resources_pages_MembersAccess_RoleMappingRulesTab_jsx-node_modules_rc-util_es_Children_to-a4eed0.f44a72ab.chunk.js 23.1 KiB (javascript) 277 bytes (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_UrlRulesTab_jsx-src_resources_components_ContentGate_defaul-2e299f-rtl.css, src_resources_pages_MembersAccess_UrlRulesTab_jsx-src_resources_components_ContentGate_defaul-2e299f.569cecdf.chunk.css, src_resources_pages_MembersAccess_UrlRulesTab_jsx-src_resources_components_ContentGate_defaul-2e299f.c37456ca.chunk.js 11.4 KiB (javascript) 6.42 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_MembersAccess_index_jsx.af086239.chunk.js 1 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Modules_index_jsx-node_modules_rc-util_es_Children_toArray_js-node_module-e4cd69.b07b5bed.chunk.js 39.3 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Overview_index_jsx-src_resources_components_billing-group_scss-src_resour-7d76fa-rtl.css, src_resources_pages_Overview_index_jsx-src_resources_components_billing-group_scss-src_resour-7d76fa.b8046782.chunk.css, src_resources_pages_Overview_index_jsx-src_resources_components_billing-group_scss-src_resour-7d76fa.bdc8218a.chunk.js 91.6 KiB (javascript) 6.38 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_ProfileBuilder_MyAccountEditor_jsx-src_resources_libs_translate-field_tra-2ff95f-rtl.css, src_resources_pages_ProfileBuilder_MyAccountEditor_jsx-src_resources_libs_translate-field_tra-2ff95f.d1dd683c.chunk.css, src_resources_pages_ProfileBuilder_MyAccountEditor_jsx-src_resources_libs_translate-field_tra-2ff95f.e1d165d9.chunk.js 45.1 KiB (javascript) 7.01 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_RenewalFlow_index_jsx-src_resources_components_billing-group_scss-src_res-b7a9e1-rtl.css, src_resources_pages_RenewalFlow_index_jsx-src_resources_components_billing-group_scss-src_res-b7a9e1.c2183a66.chunk.css, src_resources_pages_RenewalFlow_index_jsx-src_resources_components_billing-group_scss-src_res-b7a9e1.b0445bd6.chunk.js 26.4 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_EmailSettings_jsx.f11f70bd.chunk.js 12.8 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_FeatureManagerSettings_jsx-src_resources_components_billing-grou-61af86-rtl.css, src_resources_pages_Settings_FeatureManagerSettings_jsx-src_resources_components_billing-grou-61af86.c2183a66.chunk.css, src_resources_pages_Settings_FeatureManagerSettings_jsx-src_resources_components_billing-grou-61af86.15cf30bd.chunk.js 19.5 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_GatewayHealthDashboard_jsx.d83b0ab5.chunk.js 47.9 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_GeneralSettings_jsx-src_resources_components_billing-group_scss--50d618-rtl.css, src_resources_pages_Settings_GeneralSettings_jsx-src_resources_components_billing-group_scss--50d618.c2183a66.chunk.css, src_resources_pages_Settings_GeneralSettings_jsx-src_resources_components_billing-group_scss--50d618.346058a7.chunk.js 36.5 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_PlanSwitchingSettings_jsx-src_resources_components_billing-group-5b72c6-rtl.css, src_resources_pages_Settings_PlanSwitchingSettings_jsx-src_resources_components_billing-group-5b72c6.c2183a66.chunk.css, src_resources_pages_Settings_PlanSwitchingSettings_jsx-src_resources_components_billing-group-5b72c6.a68ece40.chunk.js 16.9 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_ProfileFieldsSettings_jsx-src_resources_libs_translate-field_tra-d5ca9f-rtl.css, src_resources_pages_Settings_ProfileFieldsSettings_jsx-src_resources_libs_translate-field_tra-d5ca9f.d1dd683c.chunk.css, src_resources_pages_Settings_ProfileFieldsSettings_jsx-src_resources_libs_translate-field_tra-d5ca9f.299179db.chunk.js 48.7 KiB (javascript) 7.01 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_RefundsSettings_jsx-src_resources_components_billing-group_scss--e9abc0-rtl.css, src_resources_pages_Settings_RefundsSettings_jsx-src_resources_components_billing-group_scss--e9abc0.c2183a66.chunk.css, src_resources_pages_Settings_RefundsSettings_jsx-src_resources_components_billing-group_scss--e9abc0.7b1a4a64.chunk.js 13.7 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_SkipPauseSettings_jsx-src_resources_components_billing-group_scs-c46b5e-rtl.css, src_resources_pages_Settings_SkipPauseSettings_jsx-src_resources_components_billing-group_scs-c46b5e.c2183a66.chunk.css, src_resources_pages_Settings_SkipPauseSettings_jsx-src_resources_components_billing-group_scs-c46b5e.14ef9248.chunk.js 17.7 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Settings_ToolkitSettings_jsx-src_resources_components_billing-group_scss--b368a4-rtl.css, src_resources_pages_Settings_ToolkitSettings_jsx-src_resources_components_billing-group_scss--b368a4.c2183a66.chunk.css, src_resources_pages_Settings_ToolkitSettings_jsx-src_resources_components_billing-group_scss--b368a4.f2d5d2dc.chunk.js 22 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Shortcodes_ForDevelopersPage_jsx-src_resources_components_ContentGate_def-f43c43-rtl.css, src_resources_pages_Shortcodes_ForDevelopersPage_jsx-src_resources_components_ContentGate_def-f43c43.cd5c4afa.chunk.css, src_resources_pages_Shortcodes_ForDevelopersPage_jsx-src_resources_components_ContentGate_def-f43c43.470da5b5.chunk.js 9.62 KiB (javascript) 3.89 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Shortcodes_jsx-src_resources_components_ContentGate_default-message-help_scss-rtl.css, src_resources_pages_Shortcodes_jsx-src_resources_components_ContentGate_default-message-help_scss.5769c8c5.chunk.css, src_resources_pages_Shortcodes_jsx-src_resources_components_ContentGate_default-message-help_scss.e7f90d19.chunk.js 8.85 KiB (javascript) 277 bytes (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_StoreCredit_CreditHistory_jsx.7a1e2031.chunk.js 19.3 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_StoreCredit_StoreCreditManagement_jsx-rtl.css, src_resources_pages_StoreCredit_StoreCreditManagement_jsx.c7d0d0f5.chunk.css, src_resources_pages_StoreCredit_StoreCreditManagement_jsx.43319693.chunk.js 42.2 KiB (javascript) 4.18 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_StoreCredit_StoreCreditSettings_jsx-src_resources_components_billing-grou-0cc63a-rtl.css, src_resources_pages_StoreCredit_StoreCreditSettings_jsx-src_resources_components_billing-grou-0cc63a.c2183a66.chunk.css, src_resources_pages_StoreCredit_StoreCreditSettings_jsx-src_resources_components_billing-grou-0cc63a.ab7c61fb.chunk.js 16 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionDetail_jsx-src_resources_components_billing-group_scss-src_re-a2ccfd-rtl.css, src_resources_pages_SubscriptionDetail_jsx-src_resources_components_billing-group_scss-src_re-a2ccfd.3e7c817a.chunk.css, src_resources_pages_SubscriptionDetail_jsx-src_resources_components_billing-group_scss-src_re-a2ccfd.ac69abfb.chunk.js 170 KiB (javascript) 15.1 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionEdit_jsx-src_resources_components_billing-group_scss-src_reso-881b88-rtl.css, src_resources_pages_SubscriptionEdit_jsx-src_resources_components_billing-group_scss-src_reso-881b88.c40b10ba.chunk.css, src_resources_pages_SubscriptionEdit_jsx-src_resources_components_billing-group_scss-src_reso-881b88.60d798b7.chunk.js 41.3 KiB (javascript) 9.93 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionFeatureLog_jsx.a7bdc8c3.chunk.js 18.3 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionForm_jsx-src_resources_components_billing-group_scss-src_reso-e6bd78-rtl.css, src_resources_pages_SubscriptionForm_jsx-src_resources_components_billing-group_scss-src_reso-e6bd78.c2183a66.chunk.css, src_resources_pages_SubscriptionForm_jsx-src_resources_components_billing-group_scss-src_reso-e6bd78.7d6945b2.chunk.js 54.9 KiB (javascript) 8.82 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionPlans_index_jsx-rtl.css, src_resources_pages_SubscriptionPlans_index_jsx.11047ff4.chunk.css, src_resources_pages_SubscriptionPlans_index_jsx.b3816b4d.chunk.js 13.2 KiB (javascript) 4.25 KiB (css/mini-extract) [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_SubscriptionsList_jsx.99125b17.chunk.js 30.6 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Webhooks_HowToPage_jsx.70e59248.chunk.js 13.6 KiB [rendered]
+chunk (runtime: admin/mainadmin) src_resources_pages_Webhooks_index_jsx-src_resources_libs_skeleton_skeleton_scss-rtl.css, src_resources_pages_Webhooks_index_jsx-src_resources_libs_skeleton_skeleton_scss.f0abccb0.chunk.css, src_resources_pages_Webhooks_index_jsx-src_resources_libs_skeleton_skeleton_scss.e14d6d33.chunk.js 60.5 KiB (javascript) 3.45 KiB (css/mini-extract) [rendered]
+chunk (runtime: store-api-cart-subscription) store-api-cart-subscription.css, store-api-cart-subscription.js, store-api-cart-subscription-rtl.css, store-api-cart-subscription.asset.php (store-api-cart-subscription) 3.05 KiB (javascript) 10.8 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: subscription-box-frontend) subscription-box-frontend.css, subscription-box-frontend.js, subscription-box-frontend-rtl.css, subscription-box-frontend.asset.php (subscription-box-frontend) 42.1 KiB (javascript) 14.9 KiB (css/mini-extract) [entry] [rendered]
+chunk (runtime: subscription-variable-product) subscription-variable-product.js, subscription-variable-product.asset.php (subscription-variable-product) 2.8 KiB [entry] [rendered]
+chunk (runtime: admin/mainadmin) vendors/babel.791ff673.chunk.js (vendors/babel) (id hint: defaultVendors) 20.6 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/babel)
+chunk (runtime: admin/mainadmin) vendors/d3-scale.9030efbe.chunk.js (vendors/d3-scale) (id hint: defaultVendors) 32.7 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/d3-scale)
+chunk (runtime: admin/mainadmin) vendors/d3-shape.2a1af5e0.chunk.js (vendors/d3-shape) (id hint: defaultVendors) 28.5 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/d3-shape)
+chunk (runtime: admin/mainadmin) vendors/decimal.js-light.37766c23.chunk.js (vendors/decimal.js-light) (id hint: defaultVendors) 52.1 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/decimal.js-light)
+chunk (runtime: admin/mainadmin) vendors/dnd-kit.85330af0.chunk.js (vendors/dnd-kit) (id hint: defaultVendors) 130 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/dnd-kit)
+chunk (runtime: admin/mainadmin) vendors/es-toolkit.496c3e27.chunk.js (vendors/es-toolkit) (id hint: defaultVendors) 42.8 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/es-toolkit)
+chunk (runtime: admin/mainadmin) vendors/immer.717bd4fb.chunk.js (vendors/immer) (id hint: defaultVendors) 37.3 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/immer)
+chunk (runtime: admin/mainadmin) vendors/lucide-react.9d9105f2.chunk.js (vendors/lucide-react) (id hint: defaultVendors) 103 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/lucide-react)
+chunk (runtime: admin/mainadmin) vendors/rc-component.4a0b28fc.chunk.js (vendors/rc-component) (id hint: defaultVendors) 39.8 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/rc-component)
+chunk (runtime: admin/mainadmin) vendors/rc-field-form.e92e3888.chunk.js (vendors/rc-field-form) (id hint: defaultVendors) 95.4 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/rc-field-form)
+chunk (runtime: admin/mainadmin) vendors/react-redux.dc722b35.chunk.js (vendors/react-redux) (id hint: defaultVendors) 36.6 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/react-redux)
+chunk (runtime: admin/mainadmin) vendors/recharts.9c78ff62.chunk.js (vendors/recharts) (id hint: defaultVendors) 782 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/recharts)
+chunk (runtime: admin/mainadmin) vendors/reduxjs.47e6b5b6.chunk.js (vendors/reduxjs) (id hint: defaultVendors) 127 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/reduxjs)
+chunk (runtime: admin/mainadmin) vendors/reselect.db8e93d9.chunk.js (vendors/reselect) (id hint: defaultVendors) 21.5 KiB [rendered] split chunk (cache group: defaultVendors) (name: vendors/reselect)
+orphan modules 3.88 MiB (javascript) 42.2 KiB (runtime) [orphan] 2262 modules
+runtime modules 40.8 KiB 42 modules
+built modules 5.53 MiB (javascript) 685 KiB (css/mini-extract) 366 KiB (asset) [built]
+  modules by path ./node_modules/ 1.98 MiB 533 modules
+  modules by path ./src/ 3.56 MiB (javascript) 685 KiB (css/mini-extract) 366 KiB (asset)
+    javascript modules 3.56 MiB 190 modules
+    css modules 685 KiB 46 modules
+    asset modules 366 KiB (asset) 462 bytes (javascript) 11 modules
+  external ["wp","i18n"] 42 bytes [built] [code generated]
+  external "ReactJSXRuntime" 42 bytes [built] [code generated]
+  external ["wp","element"] 42 bytes [built] [code generated]
+  external ["wp","htmlEntities"] 42 bytes [built] [code generated]
+  external "React" 42 bytes [built] [code generated]
+  external "ReactDOM" 42 bytes [built] [code generated]
+  
+2026-12-14 18:02:58: webpack 5.105.2 compiled successfully in 10794 ms (462938ecf4bddc557fb8)
+
+> arraysubs@2.1.4 make-pot
+> node workflow-scripts/make-pot.js
+
+Plugin file detected.
+Warning: The string "%1$s ending in %2$s" has 3 different translator comments. (src/Features/AutomaticPayments/Gateways/Mollie/MollieDelegate.php:1362)
+translators: 1: card brand, 2: last 4 digits
+translators: 1: card brand or bank-debit scheme, 2: last 4 digits
+translators: 1: card brand, 2: last four digits.
+Warning: The string "%1$s — every %2$d %3$s" has 2 different translator comments. (src/Features/AutomaticPayments/Gateways/Paddle/PaddleProductSync.php:456)
+translators: 1: product name, 2: interval count, 3: period.
+translators: 1: product name, 2: billing interval, 3: billing period
+Warning: The string "Paddle checkout setup failed: %s" has 2 different translator comments. (src/Features/AutomaticPayments/Gateways/Paddle/Traits/PaddleCheckoutTrait.php:326)
+translators: %s: error message
+translators: %s: Paddle API error message.
+Warning: The string "%1$s — one-time %2$s %3$s" has 2 different translator comments. (src/Features/AutomaticPayments/Gateways/Paddle/Traits/PaddleCheckoutTrait.php:1051)
+translators: 1: line label, 2: amount, 3: currency code
+translators: 1: product name, 2: amount, 3: currency code
+Warning: The string "Reason: %s." has 3 different translator comments. (src/Features/AutomaticPayments/Services/DisputeRecorder.php:287)
+translators: %s: reason given by the payment provider
+translators: %s: failure reason e.g. "the card issuer or bank refused the payment"
+translators: %s: cancellation reason
+Warning: The string "%1$s: %2$s" has 3 different translator comments. (src/Features/CustomerPortal/Services/SubscriptionCard.php:184)
+translators: 1: feature name, 2: available feature value.
+translators: 1: date label, 2: date value
+translators: 1: variation name, 2: validation message.
+Warning: The string "Subscription #%d" has 2 different translator comments. (src/Features/CustomerPortal/views/view-subscription.php:118)
+translators: %d: subscription detail ID
+translators: %d: subscription ID.
+Warning: The string "%d day" has 3 different translator comments. (src/Features/Emails/Emails/SubscriptionPausedEmail.php:59)
+translators: %d: number of paused days.
+translators: %d: number of days subscription is paused
+translators: %d: number of days.
+Warning: The string "%d hour" has 2 different translator comments. (src/Features/Emails/Emails/SubscriptionResumedEmail.php:138)
+translators: %d: number of paused hours.
+translators: %d: number of hours.
+Warning: The string "Subscription #%s" has 2 different translator comments. (src/Features/Emails/templates/admin-new-subscription.php:31)
+translators: %s: Subscription ID
+translators: %s: subscription ID.
+Warning: The string "Hi %s," has 3 different translator comments. (src/Features/Emails/templates/customer-auto-downgrade.php:22)
+translators: %s: Customer first name
+translators: %s: Customer first name.
+translators: %s: customer first name.
+Warning: The string "Product: %s" has 2 different translator comments. (src/Features/Emails/templates/plain/admin-new-subscription.php:42)
+translators: %s: product name
+translators: %s: product name.
+Warning: The string "Next Payment: %s" has 2 different translator comments. (src/Features/Emails/templates/plain/admin-new-subscription.php:84)
+translators: %s: next payment date
+translators: %s: next payment date.
+Warning: The string "Status: %s" has 2 different translator comments. (src/Features/Emails/templates/plain/admin-payment-failed.php:65)
+translators: %s: subscription status
+translators: %s: subscription status.
+Warning: The string "Reason: %s" has 3 different translator comments. (src/Features/Emails/templates/plain/admin-subscription-pending-cancellation.php:73)
+translators: %s: reason
+translators: %s: pause reason.
+translators: %s: skip reason.
+Warning: The string "View your subscription: %s" has 2 different translator comments. (src/Features/Emails/templates/plain/customer-auto-downgrade.php:65)
+translators: %s: My Account subscription URL
+translators: %s: subscription management URL
+Warning: The string "Manage subscription: %s" has 2 different translator comments. (src/Features/Emails/templates/plain/customer-skip-undone.php:87)
+translators: %s: customer account URL.
+translators: %s: manage subscription URL
+Warning: The string "Product #%d" has 3 different translator comments. (src/Features/Integrations/Services/FluentCrm.php:377)
+translators: %d: WooCommerce product ID.
+translators: %d: product ID number
+translators: %d: product ID.
+Warning: The string "#%d" has 2 different translator comments. (src/Features/Integrations/Support/PurchasableAttachment.php:368)
+translators: %d: attached item ID.
+translators: %d: attempt number.
+Warning: The string "Login as %s" has 2 different translator comments. (src/Features/LoginAsUser/Services/AdminHooks.php:331)
+translators: %s: user display name
+translators: %s: customer name.
+Warning: The string "%s%% off" has 2 different translator comments. (src/Features/MemberInsight/Support/CustomerDiscounts.php:245)
+translators: %s: percentage.
+translators: %s: discount percentage.
+Warning: The string "%s off" has 2 different translator comments. (src/Features/MemberInsight/Support/CustomerDiscounts.php:252)
+translators: %s: amount.
+translators: %s: formatted discount.
+Warning: The string "Plan %s completed successfully" has 2 different translator comments. (src/Features/PlanSwitching/REST/SwitchController.php:1006)
+translators: %s: switch type.
+translators: %s: switch type
+Warning: The string "%1$s - Subscription #%2$d" has 2 different translator comments. (src/Features/PlanSwitching/Services/PlanManager.php:1547)
+translators: 1: product name, 2: subscription ID
+translators: 1: product name, 2: subscription ID.
+Warning: The string "%1$s (#%2$d)" has 3 different translator comments. (src/Features/ProductLifecycle/Services/Hooks.php:864)
+translators: 1: media title, 2: attachment ID.
+translators: 1: box product name, 2: subscription ID.
+translators: 1: product name, 2: product ID.
+Warning: The string "every %1$d %2$s" has 2 different translator comments. (src/Features/RecurringBilling/Services/OrderCreation.php:302)
+translators: %1$d: interval, %2$s: period (day/week/month/year)
+translators: 1: interval, 2: billing period with the correct plural form.
+Warning: The string "Renewal payment failed: %s" has 3 different translator comments. (src/Features/RecurringBilling/Services/RenewalProcessor.php:882)
+translators: %s: failure reason
+translators: %s: Gateway payment failure message.
+translators: %s: error message
+Warning: The string "Every %s" has 2 different translator comments. (src/Features/SubscriptionAdmin/REST/SubscriptionController.php:555)
+translators: %s: translated billing duration such as "1 day" or "2 months".
+translators: %s: period label (e.g., "week", "month")
+Warning: The string "%d product" has 3 different translator comments. (src/Features/SubscriptionBox/REST/BoxController.php:191)
+translators: %d: number of eligible products.
+translators: %d: freebie count.
+translators: %d: number of freebie products.
+Warning: The string "%d billing cycle" has 2 different translator comments. (src/Features/SubscriptionBox/views/box-builder.php:54)
+translators: %d: total number of billing cycles for subscription duration
+translators: %d: number of billing cycles
+Warning: The string "Gateway (%s)" has 2 different translator comments. (src/Features/SubscriptionNotes/Services/AutoNotes.php:1019)
+translators: %s: gateway name
+translators: %s: payment gateway name.
+Warning: The string "Admin (%s)" has 2 different translator comments. (src/Features/SubscriptionNotes/Services/AutoNotes.php:1055)
+translators: %s: admin display name
+translators: %s: administrator display name.
+Warning: The string "Customer (%s)" has 2 different translator comments. (src/Features/SubscriptionNotes/Services/AutoNotes.php:1067)
+translators: %s: customer display name
+translators: %s: customer display name.
+Warning: The string "%s free trial" has 2 different translator comments. (src/Features/SubscriptionProducts/Services/AdminPricing.php:144)
+translators: %s: trial duration, such as 7 days or 1 month.
+translators: %s: trial period duration (e.g., "7 days", "1 month")
+Warning: The string "+ %s signup fee" has 2 different translator comments. (src/Features/SubscriptionProducts/Services/AdminPricing.php:153)
+translators: %s: formatted signup fee amount or range.
+translators: %s: one-time signup fee amount charged at purchase
+Warning: The string "%1$s %2$s for the first %3$d payments, then %4$s %2$s" has 2 different translator comments. (src/Features/SubscriptionProducts/Services/CartSummary.php:296)
+translators: %1$s: initial amount, %2$s: billing schedule, %3$d: initial payment count, %4$s: later amount.
+translators: %1$s: price, %2$s: billing schedule, %3$d: number of payments, %4$s: renewal price
+Warning: The string "%1$s %2$s" has 3 different translator comments. (src/Features/SubscriptionProducts/Services/CartSummary.php:315)
+translators: 1: recurring amount, 2: billing schedule
+translators: 1: subscription price amount, 2: billing cycle frequency
+translators: 1: action label, 2: module title.
+Warning: The string "Renews at %1$s %2$s after %3$d payments." has 2 different translator comments. (src/Features/SubscriptionProducts/Services/Hooks.php:974)
+translators: %1$s renewal price html, %2$s billing schedule text, %3$d payment count
+translators: %1$s: renewal price, %2$s: billing schedule, %3$d: number of initial payments
+Warning: The string "Then %1$s %2$s." has 2 different translator comments. (src/Features/SubscriptionProducts/Services/Hooks.php:976)
+translators: %1$s renewal price html, %2$s billing schedule text
+translators: %1$s: renewal price, %2$s: billing schedule
+Warning: The string "%1$d %2$s" has 4 different translator comments. (src/functions/date-calculations.php:311)
+translators: 1: duration number, 2: period label such as "day" or "weeks".
+translators: 1: billing interval number, 2: billing period label.
+translators: 1: duration number, 2: period name in plural (e.g., "days", "months")
+translators: 1: billing interval, 2: translated billing period.
+Warning: The string "every %s" has 2 different translator comments. (src/functions/subscription-helpers.php:633)
+translators: %s: billing duration such as "1 week" or "2 months".
+translators: %s: billing period.
+Warning: The string "Edit %s" has 4 different translator comments. (src/resources/components/quick-product/ProductReview.jsx:76)
+translators: %s: product creation step name.
+translators: %s: item name.
+translators: %s: setup wizard section title.
+translators: %s: endpoint name.
+Warning: The string "Delete %s" has 2 different translator comments. (src/resources/components/RestrictionRuleBuilder/RuleFlowEditor.jsx:276)
+translators: %s: item name or type.
+translators: %s: item type.
+Warning: The string "Day %d" has 2 different translator comments. (src/resources/components/subscription-box/SyncRenewalsBuilder.jsx:278)
+translators: %d: day of the billing cycle.
+translators: %d: last day of the billing cycle.
+Warning: The string "%s navigation" has 2 different translator comments. (src/resources/components/TopHeader.jsx:32)
+Translators: %s is the current admin section, such as Settings.
+translators: %s: navigation group label.
+Warning: The string "%1$d of %2$d" has 2 different translator comments. (src/resources/libs/data-list/components/Pagination.jsx:29)
+translators: 1: current page, 2: total pages.
+translators: 1: attempts made, 2: maximum attempts.
+Success: POT file successfully generated.
+Mapped 267 JavaScript sources to stable catalog aliases; dropped 11 references to JavaScript outside the compiled assets and 2 messages found only there.
+
+> arraysubs@2.1.4 i18n:update
+> node workflow-scripts/i18n-update.js
+
+No arraysubs-<locale>.po catalogs in languages; nothing to update.

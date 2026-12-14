@@ -1,0 +1,28 @@
+OK twentytwentyfive regular-simple desktop
+OK twentytwentyfive regular-simple mobile
+OK twentytwentyfive tiered-simple desktop
+OK twentytwentyfive tiered-simple mobile
+OK twentytwentyfive trial-simple desktop
+OK twentytwentyfive trial-simple mobile
+OK twentytwentyfive lifetime-simple desktop
+OK twentytwentyfive lifetime-simple mobile
+OK twentytwentyfive finite-simple desktop
+OK twentytwentyfive finite-simple mobile
+OK twentytwentyfive tiered-variable desktop
+OK twentytwentyfive tiered-variable mobile
+OK twentytwentyfive standard-variable desktop
+OK twentytwentyfive standard-variable mobile
+OK twentytwentyfive grouped desktop
+OK twentytwentyfive grouped mobile
+FAIL twentytwentyfive external desktop External purchase form has no external destination
+FAIL twentytwentyfive external mobile External purchase form has no external destination
+OK twentytwentyfive store-credit desktop
+OK twentytwentyfive store-credit mobile
+FAIL twentytwentyfive tiered-box desktop locator.waitFor: Timeout 3200ms exceeded.
+FAIL twentytwentyfive tiered-box mobile locator.waitFor: Timeout 3200ms exceeded.
+FAIL twentytwentyfive standard-box desktop locator.waitFor: Timeout 3200ms exceeded.
+OK twentytwentyfive standard-box mobile
+OK twentytwentyfive tiered-bundle desktop
+OK twentytwentyfive tiered-bundle mobile
+OK twentytwentyfive standard-bundle desktop
+OK twentytwentyfive standard-bundle mobile

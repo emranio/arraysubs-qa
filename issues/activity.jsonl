@@ -912,3 +912,41 @@
 {"timestamp":"2026-12-13T15:52:41.337862+06:00","action":"edit","task_id":180,"detail":"Variation titles show HTML in member and retention views"}
 {"timestamp":"2026-12-13T15:52:41.355204+06:00","action":"move","task_id":180,"detail":"in-progress -\u003e closed"}
 {"timestamp":"2026-12-14T13:07:35.426961+06:00","action":"create","task_id":181,"detail":"Cart shows a next charge after a fixed membership expires"}
+{"timestamp":"2026-12-14T16:26:36.217092+06:00","action":"create","task_id":182,"detail":"An empty subscription box can preview a negative tier total"}
+{"timestamp":"2026-12-14T16:26:36.232523+06:00","action":"create","task_id":183,"detail":"Subscription configuration footer clips Continue at phone width"}
+{"timestamp":"2026-12-14T17:39:42.37642+06:00","action":"create","task_id":184,"detail":"Box review loses keyboard focus and stops Escape from closing the dialog"}
+{"timestamp":"2026-12-14T17:40:21.117357+06:00","action":"create","task_id":185,"detail":"Store credit purchase button loses styling in the Twenty Twenty-Five product template"}
+{"timestamp":"2026-12-14T17:42:00.213796+06:00","action":"create","task_id":186,"detail":"Blocksy pushes shorter pricing groups away from related product details"}
+{"timestamp":"2026-12-14T17:42:34.628318+06:00","action":"create","task_id":187,"detail":"Related Subscriptions pushes order details past the mobile viewport"}
+{"timestamp":"2026-12-14T17:42:52.793643+06:00","action":"create","task_id":188,"detail":"OceanWP makes small tier and box amounts pale green on white"}
+{"timestamp":"2026-12-14T17:43:06.063056+06:00","action":"create","task_id":189,"detail":"OceanWP clips account order and download actions on mobile"}
+{"timestamp":"2026-12-14T17:46:03.589719+06:00","action":"create","task_id":190,"detail":"Kadence native side cart leaves regular product quantities below the title"}
+{"timestamp":"2026-12-14T17:47:24.217764+06:00","action":"create","task_id":191,"detail":"Astra OceanWP and Neve keep thumbnails in the narrow classic cart"}
+{"timestamp":"2026-12-14T17:47:24.237302+06:00","action":"create","task_id":192,"detail":"Neve shows the base billing period beside the tier price in classic cart"}
+{"timestamp":"2026-12-14T17:47:24.257417+06:00","action":"create","task_id":193,"detail":"Blocksy classic cart omits the title quantity on sold-individually products"}
+{"timestamp":"2026-12-14T17:47:40.95919+06:00","action":"create","task_id":194,"detail":"Floating language switcher covers pricing details on mobile"}
+{"timestamp":"2026-12-14T17:48:02.639678+06:00","action":"create","task_id":195,"detail":"Astra hidden address fields widen the account page before country selection"}
+{"timestamp":"2026-12-14T17:52:40.19347+06:00","action":"move","task_id":184,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T17:54:11.188244+06:00","action":"move","task_id":184,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T17:54:12.455966+06:00","action":"move","task_id":185,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T17:54:26.368237+06:00","action":"move","task_id":185,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T17:54:36.878128+06:00","action":"move","task_id":186,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:00:35.402676+06:00","action":"move","task_id":186,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:00:45.062512+06:00","action":"move","task_id":187,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:02:02.350829+06:00","action":"move","task_id":187,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:02:17.467919+06:00","action":"move","task_id":188,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:03:10.048353+06:00","action":"move","task_id":188,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:03:17.776066+06:00","action":"move","task_id":189,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:05:00.404649+06:00","action":"move","task_id":189,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:05:08.227631+06:00","action":"move","task_id":190,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:06:05.959215+06:00","action":"move","task_id":190,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:06:24.05202+06:00","action":"move","task_id":191,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:08:50.462963+06:00","action":"move","task_id":191,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:09:00.980242+06:00","action":"move","task_id":192,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:09:37.560501+06:00","action":"move","task_id":192,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:09:52.808815+06:00","action":"move","task_id":193,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:10:43.147755+06:00","action":"move","task_id":193,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:10:51.159643+06:00","action":"move","task_id":194,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:12:17.699529+06:00","action":"move","task_id":194,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-14T18:12:25.540714+06:00","action":"move","task_id":195,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-14T18:13:57.982163+06:00","action":"move","task_id":195,"detail":"in-progress -\u003e closed"}

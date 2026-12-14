@@ -1,0 +1,18 @@
+Success: Switched to 'Blocksy' theme.
+blocksy 1440 186-archive-1440 {"pickerWidth":480}
+blocksy 1440 186-related-1440 {"pickerWidth":480}
+blocksy 390 186-archive-390 {"pickerWidth":352}
+blocksy 390 Theme hides or omits related-product actions in this layout
+Success: Switched to 'Twenty Twenty-Five' theme.
+twentytwentyfive 1440 186-archive-1440 {"pickerWidth":480}
+twentytwentyfive 1440 186-related-1440 {"pickerWidth":480}
+twentytwentyfive 390 186-archive-390 {"pickerWidth":347.4375}
+twentytwentyfive 390 186-related-390 {"pickerWidth":347.4375}
+OK twentytwentyfive tiered-box desktop
+OK twentytwentyfive tiered-box mobile
+OK twentytwentyfive standard-box desktop
+OK twentytwentyfive standard-box mobile
+1440 Six months selection reached cart and test row removed
+390 Twelve weeks selection reached cart and test row removed
+Box direct link opened the builder and kept Duo selected on Review
+Independent renders of the same product get separate dialogs and the second opens its own picker.

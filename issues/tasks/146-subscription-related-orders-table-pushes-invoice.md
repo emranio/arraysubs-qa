@@ -49,3 +49,11 @@ ACCESS-002 — Live subscription Related Orders table overflows390px viewport (m
 - Proof:evidence/access-related-orders-mobile-viewport.png (390px viewport screenshot),evidence/access-subscription-mobile.png (fullpage width540); direct browser DOM layout corroboration viewport390,pageScrollWidth540,tablewidth509.8125,left30.
 - Knownscope/counterexample:Accountdetails form at390px remains readable and fits. Desktop subscriptiondetail renders fullcolumns. No Invoice action present on this fixture, but same related-orders table issue is recorded in#146. Existing#146 documents fix23c9df3 and local verification2026-10-29; present livebehavior suggests deployment alignment gap, not proof the currentlocalsource fix is broken.
 - Restoration:viewport/session only; no record/settings mutation.
+
+### Local tablet check on 2026-12-14
+
+QA task, scheduled day and plan path are N/A. Chromium with Twenty Twenty-Five on wp-test2, customer #1 admin (dev-email@wpengine.local, administrator and demo_member). Subscription #36216 and order #36215.
+
+Open http://localhost:10013/my-account/as-view-subscription/36216/ at 769px wide and scroll to Related Orders. The account sidebar leaves 471px for the table at this width. All columns and the View action should fit. Before the change the table ended at 816.67px, widening the page to 817px and clipping View. WooCommerce stacked the cells correctly at 768px and the issue was absent at 1108px.
+
+Tightened table spacing when the account column is narrow and confined any extra width to the orders area. Verified the production CSS at 769px. The table now fits the 471px column and View is fully visible. Page width equalled viewport width at 320, 390, 768, 769, 810, 849, 900, 1108 and 1280px. The 19 portal invoice assertions passed. No order or subscription changes.

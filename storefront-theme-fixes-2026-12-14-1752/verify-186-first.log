@@ -1,0 +1,9 @@
+Success: Switched to 'Twenty Twenty-Five' theme.
+twentytwentyfive 1440 186-archive-1440 {"pickerWidth":480}
+locator.waitFor: Timeout 6500ms exceeded.
+Call log:
+[2m  - waiting for locator('.related').first() to be visible[22m
+
+    at open (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:18:52)
+    at async 186 (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:98:5)
+    at async main (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:136:7)

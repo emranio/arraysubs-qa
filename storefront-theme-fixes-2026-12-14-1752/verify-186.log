@@ -1,0 +1,43 @@
+Warning: The 'Twenty Twenty-Five' theme is already active.
+twentytwentyfive 1440 186-archive-1440 {"pickerWidth":480}
+twentytwentyfive 1440 186-related-1440 {"pickerWidth":480}
+twentytwentyfive 390 186-archive-390 {"pickerWidth":347.4375}
+twentytwentyfive 390 186-related-390 {"pickerWidth":347.4375}
+Success: Switched to 'Blocksy' theme.
+blocksy 1440 186-archive-1440 {"pickerWidth":480}
+blocksy 1440 186-related-1440 {"pickerWidth":480}
+blocksy 390 186-archive-390 {"pickerWidth":352}
+blocksy 390 Theme hides or omits related-product actions in this layout
+Success: Switched to 'Astra' theme.
+astra 1440 186-archive-1440 {"pickerWidth":480}
+astra 1440 186-related-1440 {"pickerWidth":480}
+astra 390 186-archive-390 {"pickerWidth":354.8125}
+astra 390 186-related-390 {"pickerWidth":354.8125}
+Success: Switched to 'Kadence' theme.
+kadence 1440 186-archive-1440 {"pickerWidth":480}
+kadence 1440 186-related-1440 {"pickerWidth":480}
+kadence 390 186-archive-390 {"pickerWidth":350}
+kadence 390 186-related-390 {"pickerWidth":350}
+Success: Switched to 'OceanWP' theme.
+oceanwp 1440 186-archive-1440 {"pickerWidth":300}
+oceanwp 1440 186-related-1440 {"pickerWidth":300}
+oceanwp 390 186-archive-390 {"pickerWidth":300}
+oceanwp 390 186-related-390 {"pickerWidth":300}
+Success: Switched to 'GeneratePress' theme.
+generatepress 1440 186-archive-1440 {"pickerWidth":480}
+generatepress 1440 186-related-1440 {"pickerWidth":480}
+generatepress 390 186-archive-390 {"pickerWidth":350}
+generatepress 390 186-related-390 {"pickerWidth":350}
+Success: Switched to 'Neve' theme.
+locator.waitFor: Timeout 6500ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-arraysubs-tier-picker]:visible').first() to be visible[22m
+
+    at open (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:18:52)
+    at async 186 (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:70:5)
+    at async main (/Users/emran/Local Sites/wp-test2/app/public/wp-content/plugins/qa/storefront-theme-fixes-2026-12-14-1752/verify.cjs:136:7)
+Warning: The 'Neve' theme is already active.
+neve 1440 Default theme omits its archive purchase action
+neve 1440 Theme hides or omits related-product actions in this layout
+neve 390 Default theme omits its archive purchase action
+neve 390 Theme hides or omits related-product actions in this layout

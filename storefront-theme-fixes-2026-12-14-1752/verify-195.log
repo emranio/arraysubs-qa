@@ -1,0 +1,10 @@
+Warning: The 'Astra' theme is already active.
+astra 1440 address-billing-1440 {"before":1440,"after":1440,"hiddenWidth":1}
+astra 1440 address-shipping-1440 {"before":1440,"after":1440,"hiddenWidth":1}
+astra 390 address-billing-390 {"before":390,"after":390,"hiddenWidth":1}
+astra 390 address-shipping-390 {"before":390,"after":390,"hiddenWidth":1}
+Success: Switched to 'Twenty Twenty-Five' theme.
+twentytwentyfive 1440 address-billing-1440 {"before":1440,"after":1440,"hiddenWidth":1}
+twentytwentyfive 1440 address-shipping-1440 {"before":1440,"after":1440,"hiddenWidth":1}
+twentytwentyfive 390 address-billing-390 {"before":390,"after":390,"hiddenWidth":1}
+twentytwentyfive 390 address-shipping-390 {"before":390,"after":390,"hiddenWidth":1}

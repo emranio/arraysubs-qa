@@ -1,0 +1,6 @@
+oceanwp 1440 orders-1440 {"page":1440,"table":{"bounds":[319.921875,286.796875,633.078125,606.34375],"totalWidth":631},"action":{"x":850.390625,"y":347.546875,"width":72.671875,"height":32.203125}}
+oceanwp 1440 downloads-1440 {"page":1440,"table":{"bounds":[319.921875,286.796875,633.078125,211.28125],"totalWidth":631},"action":{"x":761.953125,"y":347.546875,"width":178.859375,"height":63.59375}}
+oceanwp 1440 related-orders-1440 {"page":1440,"table":{"bounds":[319.921875,1204.1875,633.078125,104.1875],"totalWidth":633},"action":{"x":845.359375,"y":1262.375,"width":45.09375,"height":34}}
+oceanwp 390 orders-390 {"page":439,"table":{"bounds":[19.5,914.671875,419.1875,1039.9375],"totalWidth":417},"action":{"x":351,"y":997.09375,"width":72.671875,"height":32.203125}}
+oceanwp 390 downloads-390 {"page":571,"table":{"bounds":[19.5,914.671875,551.875,273.625],"totalWidth":550},"action":{"x":406.078125,"y":981.40625,"width":153.109375,"height":63.59375}}
+oceanwp 390 related-orders-390 {"page":413,"table":{"bounds":[19.5,1958.9375,393.25,119.5625],"totalWidth":393},"action":{"x":338.75,"y":2017.125,"width":45.09375,"height":34}}

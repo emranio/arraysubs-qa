@@ -1,0 +1,6 @@
+Warning: The 'Neve' theme is already active.
+neve 1440 classic-unit-price-1440 [{"price":"100.00$","amounts":1,"renewals":["Renewals:","200.00$ every 6 months","Six months"]},{"price":"20.00$","amounts":1,"renewals":["Renewals:"]},{"price":"20.00$","amounts":1,"renewals":[]}]
+neve 390 classic-unit-price-390 [{"price":"100.00$","amounts":1,"renewals":["Renewals:","200.00$ every 6 months","Six months"]},{"price":"20.00$","amounts":1,"renewals":["Renewals:"]},{"price":"20.00$","amounts":1,"renewals":[]}]
+Success: Switched to 'Astra' theme.
+astra 1440 classic-unit-price-1440 [{"price":"100.00$","amounts":1,"renewals":["Renewals:","200.00$ every 6 months","Six months"]},{"price":"20.00$","amounts":1,"renewals":["Renewals:"]},{"price":"20.00$","amounts":1,"renewals":[]}]
+astra 390 classic-unit-price-390 [{"price":"100.00$","amounts":1,"renewals":["Renewals:","200.00$ every 6 months","Six months"]},{"price":"20.00$","amounts":1,"renewals":["Renewals:"]},{"price":"20.00$","amounts":1,"renewals":[]}]

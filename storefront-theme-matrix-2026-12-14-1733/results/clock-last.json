@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-12-14T11:33:41+00:00",
+  "testing_stops_utc": "2026-12-14T12:26:41+00:00",
+  "hard_deadline_utc": "2026-12-14T12:33:41+00:00",
+  "elapsed_seconds": 551,
+  "remaining_seconds": 3049,
+  "testing_remaining_seconds": 2629,
+  "phase": "surface-sweep",
+  "phase_remaining_seconds": 889,
+  "instruction": "Continue within this phase; reserve cleanup time.",
+  "exit_code": 0
+}

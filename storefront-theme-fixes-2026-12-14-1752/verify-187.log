@@ -1,0 +1,6 @@
+Warning: The 'Twenty Twenty-Five' theme is already active.
+twentytwentyfive 1440 order-subscriptions-1440 {"viewport":1440,"page":1440,".arraysubs-order-subscriptions table.order_subscriptions":[{"bounds":[540,1096.765625,680,138],"totalWidth":678}]}
+twentytwentyfive 390 order-subscriptions-390 {"viewport":390,"page":390,".arraysubs-order-subscriptions table.order_subscriptions":[{"bounds":[30,1459.546875,330,206.4375],"totalWidth":328}]}
+Success: Switched to 'GeneratePress' theme.
+generatepress 1440 order-subscriptions-1440 {"viewport":1440,"page":1440,".arraysubs-order-subscriptions table.order_subscriptions":[{"bounds":[396.8125,1554.90625,503.1875,119.5],"totalWidth":501}]}
+generatepress 390 order-subscriptions-390 {"viewport":390,"page":390,".arraysubs-order-subscriptions table.order_subscriptions":[{"bounds":[30,1341.40625,330,171.5],"totalWidth":328}]}
