@@ -1,17 +1,16 @@
 ---
 id: 19
 title: Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)
-status: blocked
+status: closed
 priority: medium
 created: 2026-08-26T14:39:51.693780229+02:00
-updated: 2026-10-31T02:33:16.054471+06:00
+updated: 2026-12-15T17:59:10.968611+06:00
 started: 2026-08-30T14:54:05.72464178+02:00
+completed: 2026-12-15T17:59:10.968611+06:00
 tags:
     - security
     - subscription-box
     - uploads
-blocked: true
-block_reason: Plugin side is done and verified (signed, authorised endpoint; no raw upload URL is published anywhere; anonymous and tampered requests get 403). The raw path /wp-content/uploads/arraysubs-box-uploads/<name> still returns 200 because this host runs Caddy, which ignores the .htaccess the plugin writes. Needs a one-line Caddy deny rule for that path — a server change outside the plugins, not applied.
 class: standard
 ---
 
@@ -86,3 +85,18 @@ ReleaseQA2026-10-31 guest browser reconfirmation (status/prioritypreserved):
 - Proof: evidence/security-box-raw-network.txt; security-box-raw-known.txt; security-box-raw-known.png (inspected).
 - Known scope: Original issue says signed, authorized plugin endpoints are fixed but Caddy ignores plugin .htaccess; a host deny rule remains outstanding. This check verifies raw-path exposure only. Signed-link authorization and arbitrary/private customer uploads were not tested or accessed. No claim that current local plugin code regressed.
 - Existing status: preserve blocked; append this run occurrence to issue #19. No new duplicate issue or status change.
+
+## 2026-12-15 local follow-up
+
+Plan for the server-independent fix. Keep existing order and cart identifiers. Protect new files before writing to uploads, convert old files in verified batches and retry failures. Verify anonymous raw access, authorized download bytes, old links, and orphan cleanup. Current QA task, schedule and plan are N/A. This is a targeted local regression, without a remote deployment.
+
+### Fixed in the local plugin on 2026-12-15
+
+Scope. Targeted regression, active QA task, scheduled day and plan path N/A. Tested locally in the in-app browser with a signed-out guest, customer 1234 (arraysubs.file.test1215, arraysubs-private-check-1215@example.test) and administrator 1 (admin). Order 36660 was built locally from the real cart with the WooCommerce line-item hook. Temporary subscription 36661 tested retention independently. No payments or customer email.
+
+1. On a WordPress PHP server that serves static files without Apache rules, open the harmless sample http://127.0.0.1:17835/wp-content/uploads/arraysubs-box-uploads/TestBoxUploadQa1215A.png before conversion. It returned HTTP 200 and displayed the 1600 × 355 PNG.
+2. Run the box upload migration. The same address now shows Page not found. The verified, decrypted data matched the sample byte for byte. The local store finished migration with zero raw box files. An interrupted migration, missing key and changed ciphertext were also tested in isolated storage.
+3. On http://127.0.0.1:17835/product/arraysubs-private-box-1215/ upload the test WebP. Review details and http://127.0.0.1:17835/checkout-2/ still show the original filename after a reload. The matching raw path returns Page not found. The encrypted copy opens to identical bytes.
+4. Open the order at http://localhost:10013/wp-admin/admin.php?page=wc-orders&action=edit&id=36660 and http://localhost:10013/my-account/view-order/36660/ as the administrator and owner respectively. Both signed downloads started in the browser. Guest and invalid-signature requests each returned HTTP 403. A five-day cleanup test kept the order and subscription files and removed the abandoned file.
+
+The core implementation now protects original content in the plugin. The prior Caddy rule is no longer required after migration. Old order references stay intact. All synthetic records, files, cart sessions and temporary servers were removed. The original local store file remains encrypted. No deployment or host changes were made. The historical remote QA site has not received this update or been rechecked.

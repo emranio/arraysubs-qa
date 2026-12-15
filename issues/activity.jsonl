@@ -950,3 +950,18 @@
 {"timestamp":"2026-12-14T18:12:17.699529+06:00","action":"move","task_id":194,"detail":"in-progress -\u003e closed"}
 {"timestamp":"2026-12-14T18:12:25.540714+06:00","action":"move","task_id":195,"detail":"open -\u003e in-progress"}
 {"timestamp":"2026-12-14T18:13:57.982163+06:00","action":"move","task_id":195,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-15T17:20:42.364715+06:00","action":"create","task_id":196,"detail":"Subscription Box answers can be interpreted as HTML in order details"}
+{"timestamp":"2026-12-15T17:20:42.381792+06:00","action":"move","task_id":196,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-15T17:35:21.042207+06:00","action":"edit","task_id":196,"detail":"Subscription Box answers can be interpreted as HTML in order details"}
+{"timestamp":"2026-12-15T17:35:21.057969+06:00","action":"move","task_id":196,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-15T17:35:21.074738+06:00","action":"create","task_id":197,"detail":"Pro profile uploads record an internal folder identifier in Activity Audits"}
+{"timestamp":"2026-12-15T17:35:21.089144+06:00","action":"move","task_id":197,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-15T17:40:58.669771+06:00","action":"edit","task_id":196,"detail":"Subscription Box answers can be interpreted as HTML in order details"}
+{"timestamp":"2026-12-15T17:40:58.690054+06:00","action":"edit","task_id":197,"detail":"Pro profile uploads record an internal folder identifier in Activity Audits"}
+{"timestamp":"2026-12-15T17:40:58.71031+06:00","action":"move","task_id":197,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-15T17:45:44.153525+06:00","action":"edit","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
+{"timestamp":"2026-12-15T17:45:44.154531+06:00","action":"unblock","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
+{"timestamp":"2026-12-15T17:45:44.170517+06:00","action":"move","task_id":19,"detail":"blocked -\u003e in-progress"}
+{"timestamp":"2026-12-15T17:45:44.206157+06:00","action":"edit","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
+{"timestamp":"2026-12-15T17:59:10.948014+06:00","action":"edit","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
+{"timestamp":"2026-12-15T17:59:10.968799+06:00","action":"move","task_id":19,"detail":"in-progress -\u003e closed"}
