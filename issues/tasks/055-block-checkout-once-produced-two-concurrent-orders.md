@@ -1,10 +1,11 @@
 ---
 id: 55
 title: Block checkout once produced two concurrent orders and charges
-status: open
+status: closed
 priority: high
 created: 2026-10-19T09:33:43.389063737+02:00
-updated: 2026-10-19T09:33:43.389063737+02:00
+updated: 2026-12-15T19:02:06.172594+06:00
+completed: 2026-12-15T00:00:00Z
 tags:
     - stripe
     - checkout
@@ -25,3 +26,5 @@ Actual: two Store API checkout requests were processed about 8 s apart (lifecycl
 Proof: qa/stripe-dev-support-2026-10-18/capture/lifecycle-events.jsonl lines for subscriptions 68293/68304; order notes on 68292/68302; Stripe PIs listed above; evidence in that folder's fixtures.json.
 Scope notes / counterexamples: two immediate repros on the same customer (one saved-card, one new-card, recorded with a HAR) each produced exactly one checkout POST, one order and one charge. Classic checkout (order 68280) did not duplicate. ArraySubs' only Block-checkout script (storeApiCartSubscription.js) registers display filters only and cannot submit checkout. Severity is high if it is product-side because it double-charges; it may also be a WooCommerce Store API concurrency behavior (no idempotency on concurrent checkout of one cart) rather than ArraySubs. Recorded for the lead to decide; no code change made.
 Repro video: N/A.
+
+Closed on 2026-12-15. The project owner confirmed that this issue was fixed previously. This closure records that confirmation without a new reproduction or retest.

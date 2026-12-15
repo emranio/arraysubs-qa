@@ -1,10 +1,11 @@
 ---
 id: 175
 title: 'Smaller Stripe/SEPA issues: partial refund double-recorded, day-21 settlement grace, Renewal Sync hides SEPA'
-status: open
+status: closed
 priority: low
 created: 2026-11-26T01:18:08.788835+06:00
-updated: 2026-11-26T01:18:08.788835+06:00
+updated: 2026-12-15T19:02:06.174011+06:00
+completed: 2026-12-15T00:00:00Z
 tags:
     - stripe
     - sepa
@@ -24,3 +25,5 @@ Affected: N/A (code-verified by investigator + adversarial verifier; not reprodu
 4) charge.failed before payment_intent.payment_failed adds a misleading 'SCA authentication failed' note on SEPA renewals (EmailManager.php:427 area) — cosmetic.
 
 **Update 2026-11-26:** Items 2 (settlement grace, now Stripe-only and tied to the settling intent) and 3 (Renewal Sync accepts stripe_* via arraysubs_is_stripe_family_gateway_id) fixed on branch fix/stripe-sepa-subgateways. Item 1 (partial refund double-recorded when the ArraySubs endpoint runs first) and item 4 (SCA note wording) are NOT fixed yet.
+
+Closed on 2026-12-15. The project owner confirmed that this issue was fixed previously. This closure records that confirmation without a new reproduction or retest.

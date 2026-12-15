@@ -1,10 +1,11 @@
 ---
 id: 150
 title: Canonical protected page denies an entitled signed-in customer while fresh URL allows access
-status: open
+status: closed
 priority: high
 created: 2026-10-31T02:16:00.85822+06:00
-updated: 2026-10-31T02:44:16.621392+06:00
+updated: 2026-12-15T19:02:06.174488+06:00
+completed: 2026-12-15T00:00:00Z
 tags:
     - release-qa
     - access
@@ -37,3 +38,5 @@ Additional scope2026-10-31: newly created Page109473 /rqa0208-access/ with activ
 
 
 Complete later fixture occurrence: customerA3252 loginrqa0208.customera,emailrqa0208-a@example.invalid,rolecustomer; product109433,subscription109453,initialorder109452. Page109473/rqa0208-access/wastrashedthroughnativeUIandPageslistconfirmed. ExistingDailyContentfixtureunchanged. CanonicaldenialvsfreshURLaccess isbrowserproof; cachingremainsinference,noauthenticationlossorguestleakproven.
+
+Closed on 2026-12-15. The project owner confirmed that this issue was fixed previously. This closure records that confirmation without a new reproduction or retest.

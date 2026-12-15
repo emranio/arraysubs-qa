@@ -965,3 +965,9 @@
 {"timestamp":"2026-12-15T17:45:44.206157+06:00","action":"edit","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
 {"timestamp":"2026-12-15T17:59:10.948014+06:00","action":"edit","task_id":19,"detail":"Subscription Box uploads are publicly readable by URL (PDF/CSV allowed)"}
 {"timestamp":"2026-12-15T17:59:10.968799+06:00","action":"move","task_id":19,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-15T19:01:38.399586+06:00","action":"edit","task_id":55,"detail":"Block checkout once produced two concurrent orders and charges"}
+{"timestamp":"2026-12-15T19:01:38.439468+06:00","action":"edit","task_id":175,"detail":"Smaller Stripe/SEPA issues: partial refund double-recorded, day-21 settlement grace, Renewal Sync hides SEPA"}
+{"timestamp":"2026-12-15T19:01:38.472977+06:00","action":"edit","task_id":150,"detail":"Canonical protected page denies an entitled signed-in customer while fresh URL allows access"}
+{"timestamp":"2026-12-15T19:02:06.172833+06:00","action":"edit","task_id":55,"detail":"Block checkout once produced two concurrent orders and charges"}
+{"timestamp":"2026-12-15T19:02:06.174076+06:00","action":"edit","task_id":175,"detail":"Smaller Stripe/SEPA issues: partial refund double-recorded, day-21 settlement grace, Renewal Sync hides SEPA"}
+{"timestamp":"2026-12-15T19:02:06.174581+06:00","action":"edit","task_id":150,"detail":"Canonical protected page denies an entitled signed-in customer while fresh URL allows access"}
