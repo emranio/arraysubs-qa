@@ -1,11 +1,12 @@
 ---
 id: 202
 title: Stripe renewal orders show no fee and a negative payout after a refund
-status: in-progress
+status: closed
 priority: medium
 created: 2026-12-16T23:44:49.618747+06:00
-updated: 2026-12-17T00:24:24.30242+06:00
+updated: 2026-12-17T01:38:29.745166+06:00
 started: 2026-12-17T00:24:24.302419+06:00
+completed: 2026-12-17T01:38:29.745166+06:00
 tags:
     - stripe
     - refunds
@@ -34,3 +35,12 @@ On a renewal charged by ArraySubs, the order never gets the Stripe fee and payou
 - Verified locally (real orders, real code of WooCommerce Stripe 11.3.0, Stripe API faked): 14 fee cases with and without Pro, the 30 earlier refund cases with Pro, and 16 of 16 right with both webhooks in parallel, half of them on older renewals. Order screen rows for a $30 renewal with a $10 refund: Stripe Fee -$1.17, Stripe Payout $18.83.
 - Test: arraysubs/workflow-scripts/tests/stripe-refund-reports.php (22 checks).
 - Left to do: deploy, then check on staging the fee and payout of the next automatic Stripe renewal, and after a small refund of an older renewal.
+
+[[2026-12-17]] Thu 01:38
+**Passed on staging 2026-12-17, after the deploy.**
+
+- Automatic renewal: subscription #36938, order #146928, $9.00, charged 2026-12-16 19:37:06 UTC. The order has a Stripe fee of $0.56 and a payout of $8.44 without the queued retry.
+- Older renewal: order #146869 showed a payout of -$5.50. After one more $0.50 refund in the Stripe test dashboard (#147149) it shows a fee of $0.51, the same as Stripe's page, and a payout of $0.80. The refund was recorded once and its note says $0.50.
+- No new failed scheduled actions since the deploy (48,932 before and after).
+- Not seen live: the retry job for a fee that is not ready yet. It is tested locally.
+- Left as it is: order #146628 keeps its -$5.84 payout until it gets another refund.

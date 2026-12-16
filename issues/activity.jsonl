@@ -994,3 +994,8 @@
 {"timestamp":"2026-12-17T00:24:24.285369+06:00","action":"edit","task_id":202,"detail":"Stripe renewal orders show no fee and a negative payout after a refund"}
 {"timestamp":"2026-12-17T00:24:24.302531+06:00","action":"move","task_id":202,"detail":"open -\u003e in-progress"}
 {"timestamp":"2026-12-17T00:24:24.320476+06:00","action":"edit","task_id":199,"detail":"Retention history backfill restarts every minute forever when one subscription has a blocked event"}
+{"timestamp":"2026-12-17T01:38:29.728341+06:00","action":"edit","task_id":202,"detail":"Stripe renewal orders show no fee and a negative payout after a refund"}
+{"timestamp":"2026-12-17T01:38:29.745266+06:00","action":"move","task_id":202,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-17T01:44:02.010052+06:00","action":"create","task_id":203,"detail":"Retention report loses the reason of some non-payment cancellations"}
+{"timestamp":"2026-12-17T01:57:19.257749+06:00","action":"edit","task_id":203,"detail":"Retention report loses the reason of some non-payment cancellations"}
+{"timestamp":"2026-12-17T01:57:19.275082+06:00","action":"move","task_id":203,"detail":"open -\u003e in-progress"}
