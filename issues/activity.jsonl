@@ -971,3 +971,15 @@
 {"timestamp":"2026-12-15T19:02:06.172833+06:00","action":"edit","task_id":55,"detail":"Block checkout once produced two concurrent orders and charges"}
 {"timestamp":"2026-12-15T19:02:06.174076+06:00","action":"edit","task_id":175,"detail":"Smaller Stripe/SEPA issues: partial refund double-recorded, day-21 settlement grace, Renewal Sync hides SEPA"}
 {"timestamp":"2026-12-15T19:02:06.174581+06:00","action":"edit","task_id":150,"detail":"Canonical protected page denies an entitled signed-in customer while fresh URL allows access"}
+{"timestamp":"2026-12-16T18:34:50.119585+06:00","action":"create","task_id":198,"detail":"Paddle refund made in WooCommerce is recorded twice when Paddle approves it"}
+{"timestamp":"2026-12-16T18:34:50.137685+06:00","action":"create","task_id":199,"detail":"Retention history backfill restarts every minute forever when one subscription has a blocked event"}
+{"timestamp":"2026-12-16T18:40:08.34431+06:00","action":"move","task_id":198,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-16T18:40:08.365253+06:00","action":"move","task_id":199,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-16T18:53:16.119005+06:00","action":"edit","task_id":198,"detail":"Paddle refund made in WooCommerce is recorded twice when Paddle approves it"}
+{"timestamp":"2026-12-16T18:53:16.133455+06:00","action":"edit","task_id":199,"detail":"Retention history backfill restarts every minute forever when one subscription has a blocked event"}
+{"timestamp":"2026-12-16T18:53:16.147324+06:00","action":"create","task_id":200,"detail":"PayPal refund made in WooCommerce can be recorded twice"}
+{"timestamp":"2026-12-16T18:53:16.161088+06:00","action":"create","task_id":201,"detail":"Partial refund made in the Stripe dashboard can be recorded twice"}
+{"timestamp":"2026-12-16T18:58:50.722368+06:00","action":"move","task_id":200,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-16T18:58:50.740676+06:00","action":"move","task_id":201,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-16T19:13:33.384999+06:00","action":"edit","task_id":200,"detail":"PayPal refund made in WooCommerce can be recorded twice"}
+{"timestamp":"2026-12-16T19:13:33.400058+06:00","action":"edit","task_id":201,"detail":"Partial refund made in the Stripe dashboard can be recorded twice"}
