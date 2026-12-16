@@ -1,11 +1,12 @@
 ---
 id: 198
 title: Paddle refund made in WooCommerce is recorded twice when Paddle approves it
-status: in-progress
+status: closed
 priority: high
 created: 2026-12-16T18:34:50.118997+06:00
-updated: 2026-12-16T18:53:16.118783+06:00
+updated: 2026-12-16T23:46:41.558566+06:00
 started: 2026-12-16T18:40:08.343902+06:00
+completed: 2026-12-16T23:46:41.558565+06:00
 tags:
     - paddle
     - refunds
@@ -36,3 +37,8 @@ A refund issued from the store is sent to Paddle once, but WooCommerce ends up w
 - Verified locally (real WooCommerce orders and refunds, Paddle API faked): 10 cases, same result with and without Pro. Before the fix, a half refund left the order fully refunded and the subscription cancelled.
 - Test: arraysubs/workflow-scripts/tests/paddle-refund-reports.php (16 checks; fails on the old code).
 - Left to do: deploy, then repeat the steps above on staging before closing. Refund #146885 must be deleted by hand.
+
+[[2026-12-16]] Wed 23:46
+**Passed on staging 2026-12-16, after the deploy.** Order #114212: a $1.00 refund from the order screen (#147063, 17:33:02 UTC, adjustment adj_01m9zymej8vqez9nhqxxc9v3nx). Paddle sent adjustment.created at 17:33:09 and the approval, adjustment.updated, at 17:40:07. Both show as processed in the webhook log. WooCommerce still has that one refund, with no second note or email.
+
+- Left as it is: the earlier duplicate, refund #146885, is still on the order and has to be deleted by hand. Until then the order shows $3.00 refunded; Paddle refunded $2.00.

@@ -983,3 +983,14 @@
 {"timestamp":"2026-12-16T18:58:50.740676+06:00","action":"move","task_id":201,"detail":"open -\u003e in-progress"}
 {"timestamp":"2026-12-16T19:13:33.384999+06:00","action":"edit","task_id":200,"detail":"PayPal refund made in WooCommerce can be recorded twice"}
 {"timestamp":"2026-12-16T19:13:33.400058+06:00","action":"edit","task_id":201,"detail":"Partial refund made in the Stripe dashboard can be recorded twice"}
+{"timestamp":"2026-12-16T23:44:49.619259+06:00","action":"create","task_id":202,"detail":"Stripe renewal orders show no fee and a negative payout after a refund"}
+{"timestamp":"2026-12-16T23:46:41.538358+06:00","action":"edit","task_id":198,"detail":"Paddle refund made in WooCommerce is recorded twice when Paddle approves it"}
+{"timestamp":"2026-12-16T23:46:41.558717+06:00","action":"move","task_id":198,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-16T23:46:41.578479+06:00","action":"edit","task_id":201,"detail":"Partial refund made in the Stripe dashboard can be recorded twice"}
+{"timestamp":"2026-12-16T23:46:41.595214+06:00","action":"move","task_id":201,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-16T23:53:06.264046+06:00","action":"edit","task_id":199,"detail":"Retention history backfill restarts every minute forever when one subscription has a blocked event"}
+{"timestamp":"2026-12-16T23:53:06.281573+06:00","action":"move","task_id":199,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-16T23:53:06.300135+06:00","action":"edit","task_id":200,"detail":"PayPal refund made in WooCommerce can be recorded twice"}
+{"timestamp":"2026-12-17T00:24:24.285369+06:00","action":"edit","task_id":202,"detail":"Stripe renewal orders show no fee and a negative payout after a refund"}
+{"timestamp":"2026-12-17T00:24:24.302531+06:00","action":"move","task_id":202,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-17T00:24:24.320476+06:00","action":"edit","task_id":199,"detail":"Retention history backfill restarts every minute forever when one subscription has a blocked event"}

@@ -4,7 +4,7 @@ title: PayPal refund made in WooCommerce can be recorded twice
 status: in-progress
 priority: high
 created: 2026-12-16T18:53:16.147104+06:00
-updated: 2026-12-16T19:13:33.384882+06:00
+updated: 2026-12-16T23:53:06.299963+06:00
 started: 2026-12-16T18:58:50.722187+06:00
 tags:
     - paypal
@@ -31,3 +31,6 @@ The same kind of error as #198. PayPal's refund ID is logged but never saved wit
 - Correction: with negative amounts the old code could not create the duplicate, it recorded nothing. With positive amounts it duplicated. Which sign PayPal sends is still not confirmed; both now work.
 - Test: arraysubs/workflow-scripts/tests/paypal-refund-reports.php (11 checks; fails on the old code).
 - Left to do: a PayPal sandbox check. PayPal is off on staging and has no webhook ID.
+
+[[2026-12-16]] Wed 23:53
+**Not retested on staging 2026-12-16.** PayPal is switched off there and has no webhook ID. The fix is deployed and tested locally only. Left to do: turn PayPal on with a sandbox webhook ID, then make one store refund and one refund in the PayPal sandbox dashboard.

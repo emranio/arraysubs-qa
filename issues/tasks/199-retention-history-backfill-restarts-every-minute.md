@@ -1,11 +1,12 @@
 ---
 id: 199
 title: Retention history backfill restarts every minute forever when one subscription has a blocked event
-status: in-progress
+status: closed
 priority: high
 created: 2026-12-16T18:34:50.13705+06:00
-updated: 2026-12-16T18:53:16.133373+06:00
+updated: 2026-12-17T00:24:24.320343+06:00
 started: 2026-12-16T18:40:08.365057+06:00
+completed: 2026-12-16T23:53:06.2814+06:00
 tags:
     - retention-analytics
     - action-scheduler
@@ -34,3 +35,12 @@ One subscription with a blocked retention event stops the history backfill for g
 - Verified locally on 1,662 subscriptions with one blocked event: the old code stopped at that subscription, the new code completed. The report page shows the blocked notice and no "still running" notice.
 - Test: arraysubspro/workflow-scripts/verify-retention-event-outbox.php (64 checks; the new ones fail on the old code).
 - Left to do: deploy, then check on staging that the job completes. The 8 blocked events stay blocked; why they were blocked is not known. The failed rows already in Scheduled Actions are not removed by this fix.
+
+[[2026-12-16]] Wed 23:53
+**Passed on staging 2026-12-16, after the deploy.** The job got past subscription #68512 and completed at 17:51:05 UTC. The last failed run is ID 197933 at 17:07 UTC, before the new code ran. No batch is queued any more. The Retention report no longer says the backfill is still running; it shows "8 lifecycle events are blocked by an integrity check".
+
+- Seen there: in the last stage each batch waited for the next page load or cron run to queue it, about one batch every one to two minutes. Changed in code the same day so that each batch queues the next one. Not deployed yet; it does not affect the result.
+- Left as it is: about 34,600 old failed rows in Scheduled Actions, and the 8 blocked events, cause unknown.
+
+[[2026-12-17]] Thu 00:24
+**Where the 48,932 failed rows on staging come from.** 34,601 are this job: it ran again about every 2 minutes from 2026-11-02 to 2026-12-16, which the server's cron did faithfully. The other 14,330 are five old sweep jobs, 2,866 rows each, from 2026-09-14 to 2026-10-05: arraysubs_sweep_gateway_payment_failure_emails, arraysubs_sweep_payment_method_required, arraysubs_sweep_renewal_payment_success_emails, arraysubs_sweep_stripe_official_webhook_retries and arraysubs_sweep_stripe_payment_method_removals. Their code is in neither plugin nor in its Git history, so each run failed with "no callbacks are registered" until Action Scheduler stopped them. None is queued any more. Action Scheduler deletes completed and canceled rows after a month, but never failed ones.
