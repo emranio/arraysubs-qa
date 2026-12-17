@@ -1,10 +1,12 @@
 ---
 id: 205
 title: Lost Stripe dispute leaves a renewal unbilled
-status: in-progress
+status: closed
 priority: medium
 created: 2026-12-17T03:34:28.219139+06:00
-updated: 2026-12-17T03:34:28.219139+06:00
+updated: 2026-12-17T16:52:42.417894+06:00
+started: 2026-12-17T16:52:42.417894+06:00
+completed: 2026-12-17T16:52:42.417894+06:00
 tags:
     - stripe
     - gateway
@@ -22,10 +24,16 @@ A renewal can stay unbilled after the customer wins a Stripe dispute over it. Se
 - Actual: ArraySubs keeps counting on the payment. The order stays On hold, its Pay page stays closed, the overdue sweeps skip it and the subscription stays Active.
 - Cause: StripeWebhookEventsTrait::handleDisputeCreated() and handleDisputeResolved() only add notes. Mollie already lets go of such a renewal.
 
-**Fixed in code 2026-12-17, not committed or deployed.** A dispute lost over the full amount now lets go of the renewal, the same way as a full refund. A bank debit that Stripe reports as lost at once counts too.
+**Fixed 2026-12-17, deployed to staging in arraysubs 74f3e0f.** A dispute lost over the full amount now lets go of the renewal, the same way as a full refund. A bank debit that Stripe reports as lost at once counts too.
 
 - An open dispute changes nothing on purpose: the store can still win it, and a renewal paid again meanwhile would be paid twice. Neither does a dispute over part of the amount.
 - If Stripe cannot be reached, the event is refused and Stripe sends it again.
 - Verified locally with and without Pro: lost, won, warning, partial, part refunded before, event sent twice, order cancelled by the merchant, normal paid renewal (only notes, as before), through both webhooks. Stripe still calls the payment succeeded afterwards, and it is not taken again.
 - Test: arraysubs/workflow-scripts/tests/stripe-lost-dispute.php (12 checks).
-- Left to do: deploy. A live check needs a Stripe test card that creates a dispute, on a renewal whose payment could not complete it.
+- Not tested live: the lost dispute itself. It needs a Stripe test card that creates a dispute, on a renewal whose payment could not complete it.
+
+**Staging regression check 2026-12-17: normal Stripe renewals still work.** First renewal charged on the new code, at https://mirror-help.arrayhash.com:
+
+- Order #147418, subscription #68315 (cycle 60): $7.31 charged at 10:47 UTC. Order Completed, Stripe Fee $0.51 and Stripe Payout $6.80 saved.
+- The gateway log shows one payment created for the order. The two repeated Stripe messages were skipped as duplicates. No errors in that day's gateway log.
+- The subscription stayed Active, with 60 completed payments and the next one on 2026-12-18 07:23 UTC.

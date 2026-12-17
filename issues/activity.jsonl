@@ -1003,3 +1003,5 @@
 {"timestamp":"2026-12-17T02:35:18.63262+06:00","action":"move","task_id":203,"detail":"in-progress -\u003e closed"}
 {"timestamp":"2026-12-17T03:34:28.202053+06:00","action":"create","task_id":204,"detail":"Paddle refunds and chargebacks of one-time orders are not recorded"}
 {"timestamp":"2026-12-17T03:34:28.219336+06:00","action":"create","task_id":205,"detail":"Lost Stripe dispute leaves a renewal unbilled"}
+{"timestamp":"2026-12-17T15:32:20.024196+06:00","action":"move","task_id":204,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-17T16:52:42.417999+06:00","action":"move","task_id":205,"detail":"in-progress -\u003e closed"}
