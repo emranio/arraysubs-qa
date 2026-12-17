@@ -1,11 +1,12 @@
 ---
 id: 203
 title: Retention report loses the reason of some non-payment cancellations
-status: in-progress
+status: closed
 priority: medium
 created: 2026-12-17T01:44:02.009671+06:00
-updated: 2026-12-17T01:57:19.274956+06:00
+updated: 2026-12-17T02:35:18.632163+06:00
 started: 2026-12-17T01:57:19.274955+06:00
+completed: 2026-12-17T02:35:18.632162+06:00
 tags:
     - retention-analytics
     - reports
@@ -36,3 +37,10 @@ When a subscription is cancelled for non-payment, the Retention report can lose 
 - Known limit: for an older event of the second kind, the report keeps the earlier cancellation date. The reason and the end of the subscription are right.
 - Test: arraysubspro/workflow-scripts/verify-retention-event-outbox.php (79 checks).
 - Left to do: deploy, then check on staging that the 8 blocked events are gone after about an hour. Any that remain have another cause.
+
+[[2026-12-17]] Thu 02:35
+**Passed on staging 2026-12-17, after the deploy.** The first sweep, 2026-12-16 20:29 UTC, repaired all 8 events on the first try (actions 198107 to 198114). The report shows 0 blocked events, its notice is amber, and unclassified cancellations went from 204 to 196.
+
+- The 8 subscriptions: #68512, #68665, #68881, #97430, #111762, #112094, #113061, #114112. All were cancelled for non-payment, with the date saved 1 to 5 seconds after the status change, so all 8 had the first cause.
+- No new failed scheduled actions (48,932 before and after).
+- Not seen live: a new non-payment cancellation since the deploy, and the second cause (cancelled, reactivated, cancelled again). Both are tested locally.

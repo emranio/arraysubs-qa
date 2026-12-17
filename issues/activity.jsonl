@@ -999,3 +999,7 @@
 {"timestamp":"2026-12-17T01:44:02.010052+06:00","action":"create","task_id":203,"detail":"Retention report loses the reason of some non-payment cancellations"}
 {"timestamp":"2026-12-17T01:57:19.257749+06:00","action":"edit","task_id":203,"detail":"Retention report loses the reason of some non-payment cancellations"}
 {"timestamp":"2026-12-17T01:57:19.275082+06:00","action":"move","task_id":203,"detail":"open -\u003e in-progress"}
+{"timestamp":"2026-12-17T02:35:18.594078+06:00","action":"edit","task_id":203,"detail":"Retention report loses the reason of some non-payment cancellations"}
+{"timestamp":"2026-12-17T02:35:18.63262+06:00","action":"move","task_id":203,"detail":"in-progress -\u003e closed"}
+{"timestamp":"2026-12-17T03:34:28.202053+06:00","action":"create","task_id":204,"detail":"Paddle refunds and chargebacks of one-time orders are not recorded"}
+{"timestamp":"2026-12-17T03:34:28.219336+06:00","action":"create","task_id":205,"detail":"Lost Stripe dispute leaves a renewal unbilled"}
